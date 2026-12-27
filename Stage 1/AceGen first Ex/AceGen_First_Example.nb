@@ -1,0 +1,2334 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 15.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[    105643,       2326]
+NotebookOptionsPosition[    103210,       2279]
+NotebookOutlinePosition[    103611,       2295]
+CellTagsIndexPosition[    103568,       2292]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{
+   RowBox[{"<<", "AceGen`"}], ";"}], "\n"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"SMSInitialize", "[", 
+    RowBox[{"\"\<FirstFunction\>\"", ",", 
+     RowBox[{"\"\<Language\>\"", "->", "\"\<Fortran\>\""}]}], "]"}], ";"}], 
+  "\n"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"SMSModule", "[", 
+    RowBox[{"\"\<FirstFunction\>\"", ",", 
+     RowBox[{"Real", "[", 
+      RowBox[{"x$$", ",", "f$$"}], "]"}]}], "]"}], ";"}], "\n"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"x", "=", 
+    RowBox[{"SMSReal", "[", "x$$", "]"}]}], ";"}], "\n"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"f", "=", 
+    RowBox[{
+     RowBox[{"x", "^", "2"}], "+", 
+     RowBox[{"Sin", "[", "x", "]"}]}]}], ";"}], "\n"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"SMSExport", "[", 
+    RowBox[{"f", ",", "f$$"}], "]"}], ";"}], "\n"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"SMSWrite", "[", "\"\<FirstFunction\>\"", "]"}], ";"}]}], "Input",
+ CellChangeTimes->{{4.0072815577421246`*^9, 4.0072815577421246`*^9}},
+ CellLabel->"In[1]:=",ExpressionUUID->"0be7d34a-8485-164e-a61b-e7d12e878d35"],
+
+Cell[BoxData[
+ TagBox[GridBox[{
+    {
+     TemplateBox[{
+       StyleBox["\"File: \"", Bold, 
+        RGBColor[0, 0, 1], StripOnInput -> False], "\"FirstFunction.f\"", 
+       StyleBox["\"  Size: \"", Bold, 
+        RGBColor[0, 0, 1], StripOnInput -> False], "883", 
+       StyleBox["\"  Time: \"", Bold, 
+        RGBColor[0, 0, 1], StripOnInput -> False], "0"},
+      "RowDefault"]},
+    {
+     TagBox[GridBox[{
+        {
+         StyleBox["\<\"Method\"\>",
+          StripOnInput->False,
+          LineColor->RGBColor[0, 0, 1],
+          FrontFaceColor->RGBColor[0, 0, 1],
+          BackFaceColor->RGBColor[0, 0, 1],
+          GraphicsColor->RGBColor[0, 0, 1],
+          FontWeight->Bold,
+          FontColor->RGBColor[0, 0, 1]], 
+         StyleBox["\<\"FirstFunction\"\>",
+          StripOnInput->False,
+          LineColor->RGBColor[0, 0, 1],
+          FrontFaceColor->RGBColor[0, 0, 1],
+          BackFaceColor->RGBColor[0, 0, 1],
+          GraphicsColor->RGBColor[0, 0, 1],
+          FontColor->RGBColor[0, 0, 1]]},
+        {
+         StyleBox["\<\"No.Formulae\"\>",
+          StripOnInput->False,
+          LineColor->RGBColor[0, 0, 1],
+          FrontFaceColor->RGBColor[0, 0, 1],
+          BackFaceColor->RGBColor[0, 0, 1],
+          GraphicsColor->RGBColor[0, 0, 1],
+          FontWeight->Bold,
+          FontColor->RGBColor[0, 0, 1]], "2"},
+        {
+         StyleBox["\<\"No.Leafs\"\>",
+          StripOnInput->False,
+          LineColor->RGBColor[0, 0, 1],
+          FrontFaceColor->RGBColor[0, 0, 1],
+          BackFaceColor->RGBColor[0, 0, 1],
+          GraphicsColor->RGBColor[0, 0, 1],
+          FontWeight->Bold,
+          FontColor->RGBColor[0, 0, 1]], "20"}
+       },
+       AutoDelete->False,
+       GridBoxAlignment->{"Columns" -> {{Left}}, "Rows" -> {{Center}}},
+       GridBoxDividers->{"Columns" -> {True, True}},
+       GridBoxFrame->{"ColumnsIndexed" -> {{{1, -1}, {1, -1}} -> True}},
+       GridBoxItemSize->{"Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+      "Grid"]}
+   },
+   DefaultBaseStyle->"Column",
+   GridBoxAlignment->{"Columns" -> {{Left}}},
+   GridBoxDividers->{"Rows" -> {True, True}},
+   GridBoxFrame->{"Columns" -> False, "Rows" -> False},
+   GridBoxItemSize->{"Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+  "Column"]], "Print",
+ CellChangeTimes->{4.007281561419567*^9},
+ CellLabel->
+  "During evaluation of \
+In[1]:=",ExpressionUUID->"eae73d0f-48a2-ec44-83b2-c90174120155"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"FilePrint", "[", "\"\<FirstFunction.f\>\"", "]"}]], "Input",
+ CellChangeTimes->{{4.0072815807605*^9, 4.0072815807605*^9}},
+ CellLabel->"In[8]:=",ExpressionUUID->"1724226e-1727-254c-9288-eddf4af38641"],
+
+Cell["\<\
+!**************************************************************
+!* AceGen    10.001 Windows (6 Aug 26)                        *
+!*           Co. J. Korelc  2020           26 Dec 26 14:46:01 *
+!**************************************************************
+! User     : Limited evaluation version
+! Notebook : AceGen_First_Example
+! Evaluation time                 : 0 s     Mode  : Optimal
+! Number of formulae              : 2       Method: Automatic
+! Subroutine                      : FirstFunction size: 20
+! Total size of Mathematica  code : 20 subexpressions
+! Total size of Fortran code      : 251 bytes
+
+!******************* S U B R O U T I N E **********************
+      SUBROUTINE FirstFunction(v,x,f)
+      IMPLICIT NONE
+      include 'sms.h'
+      INTEGER i01
+      DOUBLE PRECISION v(112),x,f
+      v(1)=x
+      f=(v(1)*v(1))+dsin(v(1))
+      END\
+\>", "Print",
+ CellChangeTimes->{4.007281582869917*^9},
+ CellLabel->
+  "During evaluation of \
+In[8]:=",ExpressionUUID->"1fc31707-5443-bc4b-92d9-d130c14a93f9"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"?", "SMSD"}]], "Input",
+ CellChangeTimes->{{4.0072851133300915`*^9, 4.0072851133300915`*^9}},
+ CellLabel->"In[9]:=",ExpressionUUID->"0a949727-f13e-b145-b8a6-1bc6984fe11b"],
+
+Cell[BoxData[
+ InterpretationBox[
+  StyleBox[
+   FrameBox[
+    DynamicModuleBox[{System`InformationDump`open$$ = True, 
+     System`InformationDump`mouseOver$$ = False}, 
+     PaneSelectorBox[{True->
+      TagBox[GridBox[{
+         {
+          ItemBox[
+           PaneBox[
+            StyleBox[
+             TagBox[
+              TooltipBox[
+               StyleBox["\<\" Symbol\"\>", "InformationRowLabel",
+                StripOnInput->False],
+               "\"Symbol\"",
+               TooltipStyle->"TextStyling"],
+              Annotation[#, "Symbol", "Tooltip"]& ], "InformationTitleText",
+             StripOnInput->False,
+             BaseStyle -> None],
+            FrameMargins->{{4, 0}, {-1, 1}}],
+           BaseStyle->"InformationTitleBackground",
+           StripOnInput->False], 
+          ItemBox[
+           PaneBox[
+            TooltipBox[
+             ButtonBox[
+              PaneSelectorBox[{False->
+               
+               DynamicBox[FEPrivate`FrontEndResource[
+                "FEBitmaps", "InformationHelpIcon"],
+                
+                ImageSizeCache->{
+                 13., {3.6340330980019644`, 9.365966901998036}}], True->
+               
+               DynamicBox[FEPrivate`FrontEndResource[
+                "FEBitmaps", "InformationHelpIconHot"],
+                
+                ImageSizeCache->{
+                 13., {3.6340330980019644`, 9.365966901998036}}]}, Dynamic[
+                CurrentValue["MouseOver"]]],
+              Appearance->None,
+              BaseStyle->"Link",
+              ButtonData->"paclet:AceGen/ref/SMSD",
+              ButtonNote->"paclet:AceGen/ref/SMSD"],
+             "\"paclet:AceGen/ref/SMSD\""],
+            FrameMargins->{{0, 4}, {0, 2}}],
+           BaseStyle->"InformationTitleBackground",
+           StripOnInput->False]},
+         {
+          ItemBox[
+           PaneBox[
+            StyleBox["\<\"AceGen`SMSD\"\>", "InformationUsageText",
+             StripOnInput->False,
+             LineSpacing->{1.5, 1.5, 3.}],
+            FrameMargins->{{10, 10}, {8, 10}}],
+           BaseStyle->"InformationUsageSubtitleBackground",
+           StripOnInput->False], 
+          ItemBox["\<\"\"\>",
+           BaseStyle->"InformationUsageSubtitleBackground",
+           StripOnInput->False]},
+         {
+          PaneBox[
+           TagBox[GridBox[{
+              {
+               StyleBox[
+                TagBox[
+                 TooltipBox[
+                  StyleBox["\<\" Definitions\"\>", "InformationRowLabel",
+                   StripOnInput->False],
+                  "\"Definitions\"",
+                  TooltipStyle->"TextStyling"],
+                 Annotation[#, "Definitions", "Tooltip"]& ], "DialogStyle",
+                StripOnInput->False]},
+              {
+               TemplateBox[{"\"\[ThinSpace]\"", 
+                 GridBox[{{
+                    RowBox[{
+                    RowBox[{"SMSD", "[", 
+                    
+                    RowBox[{
+                    "AceGen`Private`f_", ",", "AceGen`Private`v_", ",", 
+                    
+                    RowBox[{
+                    "AceGen`Private`j_String", "|", 
+                    "AceGen`Private`j_Alternatives"}]}], "]"}], ":=", 
+                    RowBox[{"SMSD", "[", 
+                    RowBox[{"AceGen`Private`f", ",", "AceGen`Private`v", ",", 
+                    RowBox[{"\"IgnoreNumbers\"", "\[Rule]", 
+                    RowBox[{"!", 
+                    RowBox[{"FreeQ", "[", 
+                    RowBox[{"AceGen`Private`j", ",", "\"IgnoreNumbers\""}], 
+                    "]"}]}]}], ",", 
+                    RowBox[{"\"Symmetric\"", "\[Rule]", 
+                    RowBox[{"!", 
+                    RowBox[{"FreeQ", "[", 
+                    RowBox[{"AceGen`Private`j", ",", "\"Symmetric\""}], 
+                    "]"}]}]}]}], "]"}]}]}, {" "}, {
+                    RowBox[{
+                    RowBox[{"SMSD", "[", 
+                    RowBox[{"AceGen`Private`f_", ",", 
+                    RowBox[{"{", "AceGen`Private`v__$V", "}"}], ",", 
+                    RowBox[{"AceGen`Private`i_", "?", 
+                    RowBox[{"(", 
+                    RowBox[{
+                    RowBox[{
+                    RowBox[{"Head", "[", "#1", "]"}], "=!=", "Rule"}], "&"}], 
+                    ")"}]}], ",", "AceGen`Private`opt___Rule"}], "]"}], ":=", 
+                    RowBox[{"SMSD", "[", 
+                    RowBox[{"AceGen`Private`f", ",", 
+                    RowBox[{"SMSReduce", "[", 
+                    RowBox[{
+                    RowBox[{"SMSIndex", "[", 
+                    RowBox[{
+                    RowBox[{"SMSGroup", "[", 
+                    RowBox[{"{", "AceGen`Private`v", "}"}], "]"}], ",", 
+                    "AceGen`Private`i"}], "]"}], ",", 
+                    RowBox[{"\"Name\"", "\[Rule]", 
+                    RowBox[{"SMSCompleteName", "[", 
+                    RowBox[{
+                    RowBox[{"SMSNameForm", "[", 
+                    RowBox[{"If", "[", 
+                    RowBox[{
+                    RowBox[{"MatchQ", "[", 
+                    RowBox[{
+                    RowBox[{
+                    RowBox[{"(", 
+                    RowBox[{
+                    RowBox[{"SMSControl", "\[LeftDoubleBracket]", 
+                    RowBox[{
+                    RowBox[{"$RE", "\[LeftDoubleBracket]", 
+                    RowBox[{"Sequence", "@@", "#1"}], 
+                    "\[RightDoubleBracket]"}], ",", "1", ",", "1"}], 
+                    "\[RightDoubleBracket]"}], "&"}], ")"}], "/@", 
+                    RowBox[{"{", "AceGen`Private`v", "}"}]}], ",", 
+                    RowBox[{"{", 
+                    RowBox[{
+                    SubscriptBox[
+                    "\"StandardForm[HoldForm[_]]\"", "\"StandardForm[_]\""], 
+                    ".."}], "}"}]}], "]"}], ",", 
+                    RowBox[{"ToString", "[", 
+                    RowBox[{"SMSControl", "\[LeftDoubleBracket]", 
+                    RowBox[{
+                    RowBox[{"$RE", "\[LeftDoubleBracket]", 
+                    RowBox[{"Sequence", "@@", 
+                    RowBox[{
+                    RowBox[{"{", "AceGen`Private`v", "}"}], 
+                    "\[LeftDoubleBracket]", "1", "\[RightDoubleBracket]"}]}], 
+                    "\[RightDoubleBracket]"}], ",", "1", ",", "1", ",", "1", 
+                    ",", "2"}], "\[RightDoubleBracket]"}], "]"}], ",", 
+                    "\"\[DoubleStruckCapitalG]\""}], "]"}], "]"}], ",", 
+                    RowBox[{
+                    RowBox[{
+                    RowBox[{"\"\"", "[", "AceGen`Private`i", "]"}], "[", 
+                    "]"}], "[", "]"}]}], "]"}]}]}], "]"}], ",", 
+                    "AceGen`Private`opt"}], "]"}]}]}, {" "}, {
+                    RowBox[{
+                    RowBox[{"SMSD", "[", 
+                    
+                    RowBox[{
+                    "AceGen`Private`f_", ",", "AceGen`Private`v_$V", ",", 
+                    RowBox[{"AceGen`Private`i_", "?", 
+                    RowBox[{"(", 
+                    RowBox[{
+                    RowBox[{
+                    RowBox[{"Head", "[", "#1", "]"}], "=!=", "Rule"}], "&"}], 
+                    ")"}]}], ",", "AceGen`Private`opt___Rule"}], "]"}], ":=", 
+                    RowBox[{"(", 
+                    RowBox[{
+                    RowBox[{"If", "[", 
+                    RowBox[{
+                    RowBox[{"!", 
+                    RowBox[{"SMSIsArray", "[", "AceGen`Private`v", "]"}]}], 
+                    ",", 
+                    RowBox[{
+                    RowBox[{"SMCError", "=", 
+                    RowBox[{"SMSInternalPost", "[", 
+                    RowBox[{"{", 
+                    
+                    RowBox[{"\"\[PartialD]\"", ",", "AceGen`Private`f", ",", 
+                    "\"/\[PartialD]\"", ",", "AceGen`Private`v", ",", 
+                    "AceGen`Private`i", ",", "\"False argument:\"", ",", 
+                    "AceGen`Private`v"}], "}"}], "]"}]}], ";", 
+                    RowBox[{"SMCAbort", "[", 
+                    
+                    RowBox[{
+                    "\"Second argument must be an AceGen array object.\"", 
+                    ",", "\"SMSD\"", ",", "\"SMSD\""}], "]"}], ";"}]}], "]"}],
+                     ";", 
+                    RowBox[{"SMSD", "[", 
+                    RowBox[{"AceGen`Private`f", ",", 
+                    RowBox[{"SMSReduce", "[", 
+                    RowBox[{
+                    RowBox[{"SMSIndex", "[", 
+                    RowBox[{"AceGen`Private`v", ",", "AceGen`Private`i"}], 
+                    "]"}], ",", 
+                    RowBox[{"\"Name\"", "\[Rule]", 
+                    RowBox[{"SMSCompleteName", "[", 
+                    RowBox[{
+                    RowBox[{"SMSNameForm", "[", "AceGen`Private`v", "]"}], 
+                    ",", 
+                    RowBox[{
+                    RowBox[{
+                    RowBox[{"\"\"", "[", "AceGen`Private`i", "]"}], "[", 
+                    "]"}], "[", "]"}]}], "]"}]}]}], "]"}], ",", 
+                    "AceGen`Private`opt"}], "]"}]}], ")"}]}]}, {" "}, {
+                    RowBox[{
+                    RowBox[{"SMSD", "[", 
+                    
+                    RowBox[{
+                    "AceGen`Private`f_", ",", "AceGen`Private`v_", ",", 
+                    "AceGen`Private`opt___Rule"}], "]"}], ":=", 
+                    RowBox[{"Module", "[", 
+                    RowBox[{
+                    RowBox[{"{", 
+                    
+                    RowBox[{"AceGen`Private`q1", ",", "AceGen`Private`q2", 
+                    ",", "AceGen`Private`q3", ",", "AceGen`Private`q4", ",", 
+                    "AceGen`Private`q5", ",", "AceGen`Private`q6", ",", 
+                    "AceGen`Private`q7", ",", "AceGen`Private`q8", ",", 
+                    "AceGen`Private`q9", ",", "AceGen`Private`q10", ",", 
+                    "AceGen`Private`p1", ",", "AceGen`Private`p2", ",", 
+                    "AceGen`Private`p3", ",", "AceGen`Private`p4", ",", 
+                    "AceGen`Private`ii", ",", "AceGen`Private`jj"}], "}"}], 
+                    ",", 
+                    RowBox[{
+                    RowBox[{"SMCCheckOptions", "[", 
+                    RowBox[{
+                    RowBox[{"{", "SMSD", "}"}], ",", "\"SMSD\"", ",", 
+                    RowBox[{"{", 
+                    RowBox[{
+                    RowBox[{"\"SaveLast\"", "\[Rule]", 
+                    RowBox[{"True", "|", "False"}]}], ",", 
+                    RowBox[{"\"SaveAll\"", "\[Rule]", 
+                    RowBox[{"True", "|", "False"}]}], ",", 
+                    RowBox[{"\"Constant\"", "\[Rule]", "_"}], ",", 
+                    RowBox[{"\"Method\"", "\[Rule]", 
+                    
+                    RowBox[{"Automatic", "|", "\"Automatic\"", "|", 
+                    "\"Forward\"", "|", "\"Backward\""}]}], ",", 
+                    RowBox[{"\"Mode\"", "\[Rule]", 
+                    
+                    RowBox[{"Automatic", "|", "\"Automatic\"", "|", 
+                    "\"Forward\"", "|", "\"Backward\""}]}], ",", 
+                    RowBox[{"\"IgnoreNumbers\"", "\[Rule]", 
+                    RowBox[{"True", "|", "False"}]}], ",", 
+                    RowBox[{"\"Symmetric\"", "\[Rule]", 
+                    RowBox[{"True", "|", "False"}]}], ",", 
+                    RowBox[{"\"IndexName\"", "\[Rule]", 
+                    RowBox[{"Automatic", "|", "_String"}]}], ",", 
+                    RowBox[{"\"Short\"", "\[Rule]", 
+                    RowBox[{"True", "|", "False"}]}], ",", 
+                    RowBox[{"\"Implicit\"", "\[Rule]", "_"}], ",", 
+                    RowBox[{"\"Dependency\"", "\[Rule]", 
+                    RowBox[{
+                    RowBox[{"{", "}"}], "|", 
+                    RowBox[{"{", 
+                    RowBox[{
+                    RowBox[{"{", 
+                    RowBox[{"_", ",", "_", ",", "_"}], "}"}], "..."}], "}"}], 
+                    "|", 
+                    RowBox[{"{", 
+                    RowBox[{"_", ",", "_", ",", "_"}], "}"}]}]}], ",", 
+                    RowBox[{"\"PartialDerivatives\"", "\[Rule]", 
+                    RowBox[{"True", "|", "False"}]}], ",", 
+                    RowBox[{"\"Post\"", "\[Rule]", 
+                    RowBox[{"{", 
+                    RowBox[{"_Rule", "..."}], "}"}]}], ",", 
+                    RowBox[{"\"Ignore\"", "\[Rule]", 
+                    RowBox[{"_Function", "|", "_Symbol"}]}]}], "}"}], ",", 
+                    "AceGen`Private`opt"}], "]"}], ";", 
+                    RowBox[{"AceGen`Private`q1", "=", 
+                    RowBox[{
+                    RowBox[{
+                    RowBox[{"{", 
+                    RowBox[{"\"SaveLast\"", ",", "\"Constant\"", ",", 
+                    "\"Mode\"", ",", "\"IgnoreNumbers\"", ",", 
+                    "\"Symmetric\"", ",", "\"IndexName\"", ",", "\"Short\"", 
+                    ",", "\"Dependency\"", ",", "\"PartialDerivatives\"", ",",
+                     "\"Implicit\"", ",", "\"Ignore\"", ",", "\"SaveAll\"", 
+                    ",", "\"Method\""}], "}"}], "/.", "\[VeryThinSpace]", 
+                    RowBox[{"{", "AceGen`Private`opt", "}"}]}], "/.", 
+                    "\[VeryThinSpace]", 
+                    RowBox[{"Options", "[", "SMSD", "]"}]}]}], ";", 
+                    RowBox[{"If", "[", 
+                    RowBox[{
+                    RowBox[{
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "13",
+                     "\[RightDoubleBracket]"}], "=!=", "Automatic"}], ",", 
+                    RowBox[{
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "3", 
+                    "\[RightDoubleBracket]"}], "=", 
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "13",
+                     "\[RightDoubleBracket]"}]}]}], "]"}], ";", 
+                    RowBox[{"SMSCheckFormula", "[", 
+                    RowBox[{
+                    RowBox[{"{", 
+                    RowBox[{"AceGen`Private`f", ",", "AceGen`Private`v"}], 
+                    "}"}], ",", "\"SMSD\""}], "]"}], ";", 
+                    RowBox[{"If", "[", 
+                    RowBox[{
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "4", 
+                    "\[RightDoubleBracket]"}], ",", 
+                    RowBox[{
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "11",
+                     "\[RightDoubleBracket]"}], "=", "NumberQ"}]}], "]"}], 
+                    ";", 
+                    RowBox[{"If", "[", 
+                    RowBox[{
+                    RowBox[{
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "10",
+                     "\[RightDoubleBracket]"}], "=!=", "Null"}], ",", 
+                    RowBox[{
+                    RowBox[{
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "8", 
+                    "\[RightDoubleBracket]"}], "=", 
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "10",
+                     "\[RightDoubleBracket]"}]}], ";", 
+                    RowBox[{"SMCPrintExplanation", "[", 
+                    
+                    RowBox[{
+                    "\"The name of the option Implicit has been changed into \
+Dependency.\"", ",", 
+                    "\"Please make the change in order to be compatible with \
+the futher AceGen versions.\"", ",", "\"SMSD\"", ",", "Red"}], "]"}], ";"}]}],
+                     "]"}], ";", 
+                    RowBox[{
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "2", 
+                    "\[RightDoubleBracket]"}], "=", 
+                    RowBox[{"Union", "[", 
+                    RowBox[{"Flatten", "[", 
+                    RowBox[{"{", 
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "2", 
+                    "\[RightDoubleBracket]"}], "}"}], "]"}], "]"}]}], ";", 
+                    RowBox[{"If", "[", 
+                    RowBox[{
+                    RowBox[{"!", 
+                    RowBox[{"MatchQ", "[", 
+                    RowBox[{
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "2", 
+                    "\[RightDoubleBracket]"}], ",", 
+                    RowBox[{"{", 
+                    RowBox[{"_$V", "..."}], "}"}]}], "]"}]}], ",", 
+                    RowBox[{
+                    RowBox[{"SMCError", "=", 
+                    RowBox[{"{", 
+                    RowBox[{"\"\[PartialD]\"", ",", 
+                    RowBox[{"SMSInternalPost", "[", "AceGen`Private`f", "]"}],
+                     ",", "\"/\[PartialD]\"", ",", 
+                    RowBox[{"SMSInternalPost", "[", "AceGen`Private`v", "]"}],
+                     ",", "\" Constant->\"", ",", 
+                    RowBox[{"SMSInternalPost", "[", 
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "2", 
+                    "\[RightDoubleBracket]"}], "]"}]}], "}"}]}], ";", 
+                    RowBox[{"SMCAbort", "[", 
+                    RowBox[{
+                    "\"Incorect value of the option Constant. Should be a \
+list of auxiliary variables.\"", ",", "\"SMSD\"", ",", "\"SMSD\""}], "]"}], 
+                    ";"}]}], "]"}], ";", 
+                    RowBox[{"If", "[", 
+                    RowBox[{
+                    RowBox[{
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "2", 
+                    "\[RightDoubleBracket]"}], "=!=", 
+                    RowBox[{"{", "}"}]}], ",", 
+                    RowBox[{
+                    RowBox[{"AceGen`Private`q10", "=", 
+                    RowBox[{
+                    RowBox[{"(", 
+                    RowBox[{
+                    RowBox[{"(", 
+                    RowBox[{
+                    RowBox[{"PrependTo", "[", 
+                    RowBox[{
+                    RowBox[{"SMSDeriveRule", "\[LeftDoubleBracket]", 
+                    
+                    RowBox[{"#1", "\[LeftDoubleBracket]", "1", 
+                    "\[RightDoubleBracket]"}], "\[RightDoubleBracket]"}], ",", 
+                    RowBox[{"{", 
+                    RowBox[{
+                    RowBox[{"++", 
+                    
+                    RowBox[{"SMSSession", "\[LeftDoubleBracket]", "14", 
+                    "\[RightDoubleBracket]"}]}], ",", "Null", ",", "0"}], 
+                    "}"}]}], "]"}], ";", 
+                    RowBox[{"{", 
+                    RowBox[{
+                    
+                    RowBox[{"#1", "\[LeftDoubleBracket]", "1", 
+                    "\[RightDoubleBracket]"}], ",", 
+                    
+                    RowBox[{"SMSSession", "\[LeftDoubleBracket]", "14", 
+                    "\[RightDoubleBracket]"}]}], "}"}]}], ")"}], "&"}], ")"}],
+                     "/@", 
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "2", 
+                    "\[RightDoubleBracket]"}]}]}], ";"}], ",", 
+                    RowBox[{
+                    RowBox[{"AceGen`Private`q10", "=", 
+                    RowBox[{"{", "}"}]}], ";"}]}], "]"}], ";", 
+                    RowBox[{"If", "[", 
+                    RowBox[{
+                    RowBox[{
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "8", 
+                    "\[RightDoubleBracket]"}], "=!=", 
+                    RowBox[{"{", "}"}]}], ",", 
+                    RowBox[{
+                    RowBox[{"AceGen`Private`q10", "=", 
+                    RowBox[{"Join", "[", 
+                    RowBox[{"AceGen`Private`q10", ",", 
+                    RowBox[{"SMSDefineDerivative", "[", 
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "8", 
+                    "\[RightDoubleBracket]"}], "]"}]}], "]"}]}], ";"}]}], 
+                    "]"}], ";", 
+                    RowBox[{"AceGen`Private`q4", "=", 
+                    RowBox[{"SMSPattern", "[", 
+                    
+                    RowBox[{"AceGen`Private`f", ",", "Null", ",", 
+                    "\"Compress\"", ",", "NumberQ", ",", 
+                    RowBox[{"0", "&"}]}], "]"}]}], ";", 
+                    RowBox[{"AceGen`Private`q5", "=", 
+                    RowBox[{"Length", "[", "AceGen`Private`q4", "]"}]}], ";", 
+                    RowBox[{"If", "[", 
+                    RowBox[{
+                    RowBox[{"AceGen`Private`q5", "\[Equal]", "0"}], ",", 
+                    RowBox[{
+                    RowBox[{"If", "[", 
+                    RowBox[{
+                    RowBox[{"AceGen`Private`q10", "=!=", 
+                    RowBox[{"{", "}"}]}], ",", 
+                    RowBox[{
+                    
+                    RowBox[{"SMSClearDerivative", "[", "AceGen`Private`q10", 
+                    "]"}], ";"}]}], "]"}], ";", 
+                    RowBox[{"AceGen`Private`p1", "=", 
+                    RowBox[{"0", " ", "AceGen`Private`v"}]}], ";", 
+                    RowBox[{"AceGen`Private`p2", "=", 
+                    RowBox[{
+                    RowBox[{
+                    RowBox[{"(", 
+                    RowBox[{
+                    RowBox[{"If", "[", 
+                    RowBox[{
+                    RowBox[{
+                    RowBox[{"Head", "[", "#1", "]"}], "===", "List"}], ",", 
+                    RowBox[{"AceGen`Private`p2", "[", "#1", "]"}], ",", 
+                    "AceGen`Private`p1"}], "]"}], "&"}], ")"}], "/@", "#1"}], 
+                    "&"}]}], ";", 
+                    RowBox[{"Return", "[", 
+                    RowBox[{
+                    RowBox[{"If", "[", 
+                    RowBox[{
+                    RowBox[{
+                    RowBox[{"Head", "[", "AceGen`Private`f", "]"}], "===", 
+                    "List"}], ",", 
+                    
+                    RowBox[{"AceGen`Private`p2", "[", "AceGen`Private`f", 
+                    "]"}], ",", "AceGen`Private`p1"}], "]"}], ",", "Module"}],
+                     "]"}]}]}], "]"}], ";", 
+                    RowBox[{"AceGen`Private`q8", "=", 
+                    RowBox[{"SMSPattern", "[", 
+                    
+                    RowBox[{"AceGen`Private`v", ",", "Null", ",", 
+                    "\"Compress\"", ",", 
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "11",
+                     "\[RightDoubleBracket]"}]}], "]"}]}], ";", 
+                    RowBox[{"If", "[", 
+                    RowBox[{
+                    RowBox[{"!", 
+                    RowBox[{"MatchQ", "[", 
+                    RowBox[{"AceGen`Private`q8", ",", 
+                    RowBox[{"{", 
+                    RowBox[{"_$V", ".."}], "}"}]}], "]"}]}], ",", 
+                    RowBox[{
+                    RowBox[{"SMCError", "=", 
+                    RowBox[{"{", 
+                    RowBox[{"\"\\nVariable: \"", ",", 
+                    RowBox[{"SMSInternalPost", "[", "AceGen`Private`v", "]"}],
+                     ",", "\" is not a true variable.\"", ",", 
+                    "\"\\nThis is typically produced by  expression of the \
+form x\[DoubleRightTee]SMSReal[...]. Here the operator \[RightTee] must be \
+used instead of \[DoubleRightTee].\"", ",", "\"\""}], "}"}]}], ";", 
+                    RowBox[{"SMCAbort", "[", 
+                    
+                    RowBox[{
+                    "\"Syntax error in differentiation. Independent variables \
+have to be true variables. \"", ",", "\"SMSD\"", ",", "\"SMSD\""}], "]"}], 
+                    ";"}]}], "]"}], ";", 
+                    RowBox[{"If", "[", 
+                    RowBox[{
+                    RowBox[{
+                    RowBox[{
+                    RowBox[{"Head", "[", "AceGen`Private`v", "]"}], "===", 
+                    "List"}], "&&", 
+                    RowBox[{
+                    RowBox[{"Length", "[", "AceGen`Private`q8", "]"}], "=!=", 
+                    RowBox[{"Length", "[", 
+                    RowBox[{"Flatten", "[", "AceGen`Private`v", "]"}], 
+                    "]"}]}], "&&", 
+                    RowBox[{
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "11",
+                     "\[RightDoubleBracket]"}], "===", 
+                    RowBox[{"(", 
+                    RowBox[{"False", "&"}], ")"}]}], "&&", 
+                    RowBox[{"!", 
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "5", 
+                    "\[RightDoubleBracket]"}]}]}], ",", 
+                    RowBox[{
+                    RowBox[{"SMCPrintExplanation", "[", 
+                    
+                    RowBox[{
+                    "\"Some of the independent variables appear several times \
+in a list of independet variables: \"", ",", 
+                    RowBox[{"SMSInternalPost", "[", "AceGen`Private`v", "]"}],
+                     ",", "\". The multiplicity of variables will be ignored. \
+See Symmetric->True option.\"", ",", "\"SMSD\"", ",", "Blue"}], "]"}], 
+                    ";"}]}], "]"}], ";", 
+                    RowBox[{"AceGen`Private`q6", "=", 
+                    RowBox[{"Length", "[", "AceGen`Private`q8", "]"}]}], ";", 
+                    RowBox[{"AceGen`Private`p1", "=", 
+                    RowBox[{"SMSVector", "\[LeftDoubleBracket]", 
+                    RowBox[{"Extract", "[", 
+                    RowBox[{"$RE", ",", 
+                    RowBox[{"Apply", "[", 
+                    RowBox[{"List", ",", "AceGen`Private`q8", ",", 
+                    RowBox[{"{", "1", "}"}]}], "]"}]}], "]"}], 
+                    "\[RightDoubleBracket]"}]}], ";", 
+                    RowBox[{"AceGen`Private`q7", "=", 
+                    RowBox[{"MatchQ", "[", 
+                    RowBox[{"AceGen`Private`p1", ",", 
+                    RowBox[{"{", 
+                    RowBox[{
+                    RowBox[{"SMSIndexF", "[", 
+                    RowBox[{"_", ",", "_", ",", "True", ",", "__"}], "]"}], 
+                    ".."}], "}"}]}], "]"}]}], ";", 
+                    RowBox[{"AceGen`Private`q9", "=", 
+                    RowBox[{"MatchQ", "[", 
+                    RowBox[{"AceGen`Private`p1", ",", 
+                    RowBox[{"{", 
+                    RowBox[{
+                    RowBox[{"SMSIndexF", "[", 
+                    RowBox[{"_", ",", "_", ",", "False", ",", "__"}], "]"}], 
+                    ".."}], "}"}]}], "]"}]}], ";", 
+                    RowBox[{"If", "[", 
+                    RowBox[{
+                    RowBox[{
+                    RowBox[{
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "3", 
+                    "\[RightDoubleBracket]"}], "===", "\"Forward\""}], "&&", 
+                    "AceGen`Private`q9"}], ",", 
+                    RowBox[{
+                    RowBox[{"SMCPrintExplanation", "[", 
+                    
+                    RowBox[{
+                    "\"Differentiation with respect to variable length arrays \
+can only be done in Backward mode\"", ",", "\"SMSD\"", ",", "Blue"}], "]"}], 
+                    ";"}]}], "]"}], ";", 
+                    RowBox[{"If", "[", 
+                    RowBox[{
+                    RowBox[{
+                    RowBox[{"VectorQ", "[", "AceGen`Private`f", "]"}], "&&", 
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "7", 
+                    "\[RightDoubleBracket]"}], "&&", 
+                    RowBox[{"!", "AceGen`Private`q7"}], "&&", 
+                    RowBox[{"!", "AceGen`Private`q9"}]}], ",", 
+                    RowBox[{
+                    RowBox[{"SMSM", "[", 
+                    RowBox[{"AceGen`Private`p3", ",", 
+                    RowBox[{"SMSArray", "[", 
+                    RowBox[{"AceGen`Private`q5", " ", "AceGen`Private`q6"}], 
+                    "]"}]}], "]"}], ";", 
+                    RowBox[{"SMSDo", "[", 
+                    
+                    RowBox[{"AceGen`Private`ii", ",", "1", ",", 
+                    "AceGen`Private`q5"}], "]"}], ";", 
+                    RowBox[{"AceGen`Private`p1", "=", 
+                    RowBox[{"SMSReduce", "[", 
+                    RowBox[{"SMSPart", "[", 
+                    RowBox[{"AceGen`Private`f", ",", "AceGen`Private`ii"}], 
+                    "]"}], "]"}]}], ";", 
+                    RowBox[{"SMSDo", "[", 
+                    RowBox[{"AceGen`Private`jj", ",", 
+                    RowBox[{"If", "[", 
+                    RowBox[{
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "5", 
+                    "\[RightDoubleBracket]"}], ",", "AceGen`Private`ii", ",", 
+                    "1"}], "]"}], ",", "AceGen`Private`q6"}], "]"}], ";", 
+                    RowBox[{"If", "[", 
+                    RowBox[{
+                    RowBox[{
+                    RowBox[{
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "3", 
+                    "\[RightDoubleBracket]"}], "===", "\"Forward\""}], "||", 
+                    RowBox[{"(", 
+                    RowBox[{
+                    RowBox[{"MatchQ", "[", 
+                    RowBox[{
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "3", 
+                    "\[RightDoubleBracket]"}], ",", 
+                    RowBox[{"Automatic", "|", "\"Automatic\""}]}], "]"}], 
+                    "&&", 
+                    RowBox[{"(", 
+                    RowBox[{
+                    RowBox[{"AceGen`Private`q6", "\[LessEqual]", "4"}], "||", 
+                    RowBox[{
+                    RowBox[{"0.8`", " ", "AceGen`Private`q6"}], 
+                    "\[LessEqual]", "AceGen`Private`q5"}]}], ")"}]}], ")"}]}],
+                     ",", 
+                    RowBox[{
+                    RowBox[{"AceGen`Private`p2", "=", 
+                    RowBox[{
+                    RowBox[{"SMSDGroup", "[", 
+                    RowBox[{
+                    RowBox[{"{", "AceGen`Private`p1", "}"}], ",", 
+                    RowBox[{"{", 
+                    RowBox[{"SMSReduce", "[", 
+                    RowBox[{"SMSIndex", "[", 
+                    RowBox[{
+                    RowBox[{"SMSGroup", "[", "AceGen`Private`q8", "]"}], ",", 
+                    "AceGen`Private`jj"}], "]"}], "]"}], "}"}], ",", 
+                    "AceGen`Private`q1"}], "]"}], "\[LeftDoubleBracket]", 
+                    RowBox[{"1", ",", "1"}], "\[RightDoubleBracket]"}]}], 
+                    ";"}], ",", 
+                    RowBox[{
+                    RowBox[{"AceGen`Private`p2", "=", 
+                    RowBox[{
+                    RowBox[{"SMSDB", "[", 
+                    RowBox[{
+                    RowBox[{"{", "AceGen`Private`p1", "}"}], ",", 
+                    RowBox[{"{", 
+                    RowBox[{"SMSReduce", "[", 
+                    RowBox[{"SMSIndex", "[", 
+                    RowBox[{
+                    RowBox[{"SMSGroup", "[", "AceGen`Private`q8", "]"}], ",", 
+                    "AceGen`Private`jj"}], "]"}], "]"}], "}"}], ",", "True", 
+                    ",", "AceGen`Private`q1"}], "]"}], "\[LeftDoubleBracket]", 
+                    RowBox[{"1", ",", "1"}], "\[RightDoubleBracket]"}]}], 
+                    ";"}]}], "]"}], ";", 
+                    RowBox[{"SMSReplacePart", "[", 
+                    RowBox[{"AceGen`Private`p3", ",", 
+                    RowBox[{
+                    RowBox[{
+                    RowBox[{
+                    RowBox[{"(", 
+                    RowBox[{"AceGen`Private`ii", "-", "1"}], ")"}], " ", 
+                    "AceGen`Private`q6"}], "+", "AceGen`Private`jj"}], 
+                    "\[Rule]", "AceGen`Private`p2"}]}], "]"}], ";", 
+                    RowBox[{"SMSEndDo", "[", "]"}], ";", 
+                    RowBox[{"SMSEndDo", "[", "AceGen`Private`p3", "]"}], ";", 
+                    RowBox[{"AceGen`Private`p2", "=", 
+                    RowBox[{"Array", "[", 
+                    RowBox[{
+                    RowBox[{
+                    RowBox[{"SMSPart", "[", 
+                    RowBox[{"AceGen`Private`p3", ",", 
+                    RowBox[{
+                    RowBox[{
+                    RowBox[{"(", 
+                    RowBox[{"#1", "-", "1"}], ")"}], " ", 
+                    "AceGen`Private`q6"}], "+", "#2"}]}], "]"}], "&"}], ",", 
+                    RowBox[{"{", 
+                    RowBox[{"AceGen`Private`q5", ",", "AceGen`Private`q6"}], 
+                    "}"}]}], "]"}]}], ";", 
+                    RowBox[{"AceGen`Private`p4", "=", 
+                    RowBox[{"Outer", "[", 
+                    RowBox[{
+                    RowBox[{
+                    RowBox[{"(", 
+                    RowBox[{
+                    RowBox[{"AceGen`Private`p1", "=", "#2"}], ";", 
+                    RowBox[{"If", "[", 
+                    RowBox[{
+                    RowBox[{"FreeQ", "[", 
+                    RowBox[{
+                    RowBox[{
+                    RowBox[{"(", 
+                    RowBox[{
+                    RowBox[{"SMSIsDepend", "[", 
+                    RowBox[{"#1", ",", "AceGen`Private`p1"}], "]"}], "&"}], 
+                    ")"}], "/@", "#1"}], ",", "1"}], "]"}], ",", "0", ",", 
+                    "1"}], "]"}]}], ")"}], "&"}], ",", 
+                    RowBox[{
+                    RowBox[{"(", 
+                    RowBox[{
+                    RowBox[{"Cases", "[", 
+                    RowBox[{"#1", ",", 
+                    RowBox[{
+                    RowBox[{"$V", "[", 
+                    RowBox[{"AceGen`Private`i_", ",", "AceGen`Private`j_"}], 
+                    "]"}], "\[RuleDelayed]", 
+                    RowBox[{"$RE", "\[LeftDoubleBracket]", 
+                    RowBox[{"AceGen`Private`i", ",", "AceGen`Private`j"}], 
+                    "\[RightDoubleBracket]"}]}], ",", 
+                    RowBox[{"{", 
+                    RowBox[{"0", ",", "\[Infinity]"}], "}"}], ",", 
+                    RowBox[{"Heads", "\[Rule]", "False"}]}], "]"}], "&"}], 
+                    ")"}], "/@", "AceGen`Private`q4"}], ",", 
+                    RowBox[{
+                    RowBox[{"(", 
+                    RowBox[{
+                    RowBox[{"$RE", "\[LeftDoubleBracket]", 
+                    RowBox[{"Sequence", "@@", "#1"}], 
+                    "\[RightDoubleBracket]"}], "&"}], ")"}], "/@", 
+                    "AceGen`Private`q8"}], ",", "1"}], "]"}]}], ";", 
+                    RowBox[{"AceGen`Private`q3", "=", 
+                    RowBox[{"AceGen`Private`p4", " ", "AceGen`Private`p2"}]}],
+                     ";", 
+                    RowBox[{"If", "[", 
+                    RowBox[{
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "5", 
+                    "\[RightDoubleBracket]"}], ",", 
+                    RowBox[{
+                    RowBox[{"If", "[", 
+                    RowBox[{
+                    RowBox[{
+                    RowBox[{"MatrixQ", "[", "AceGen`Private`v", "]"}], "&&", 
+                    RowBox[{
+                    RowBox[{"Transpose", "[", "AceGen`Private`v", "]"}], 
+                    "===", "AceGen`Private`v"}]}], ",", 
+                    RowBox[{
+                    RowBox[{"Do", "[", 
+                    RowBox[{
+                    RowBox[{"Do", "[", 
+                    RowBox[{
+                    RowBox[{
+                    RowBox[{"AceGen`Private`q3", "\[LeftDoubleBracket]", 
+                    RowBox[{"AceGen`Private`ii", ",", "AceGen`Private`jj"}], 
+                    "\[RightDoubleBracket]"}], "=", 
+                    RowBox[{"AceGen`Private`q3", "\[LeftDoubleBracket]", 
+                    RowBox[{"AceGen`Private`jj", ",", "AceGen`Private`ii"}], 
+                    "\[RightDoubleBracket]"}]}], ",", 
+                    RowBox[{"{", 
+                    RowBox[{"AceGen`Private`jj", ",", "1", ",", 
+                    RowBox[{"AceGen`Private`ii", "-", "1"}]}], "}"}]}], "]"}],
+                     ",", 
+                    RowBox[{"{", 
+                    
+                    RowBox[{"AceGen`Private`ii", ",", "2", ",", 
+                    "AceGen`Private`q5"}], "}"}]}], "]"}], ";", 
+                    RowBox[{"AceGen`Private`q3", "=", 
+                    RowBox[{"MapIndexed", "[", 
+                    RowBox[{
+                    RowBox[{
+                    RowBox[{
+                    RowBox[{"If", "[", 
+                    RowBox[{
+                    RowBox[{
+                    
+                    RowBox[{"#2", "\[LeftDoubleBracket]", "1", 
+                    "\[RightDoubleBracket]"}], "\[Equal]", 
+                    
+                    RowBox[{"#2", "\[LeftDoubleBracket]", "2", 
+                    "\[RightDoubleBracket]"}]}], ",", "1", ",", 
+                    FractionBox["1", "2"]}], "]"}], " ", "#1"}], "&"}], ",", 
+                    "AceGen`Private`q3", ",", 
+                    RowBox[{"{", "2", "}"}]}], "]"}]}], ";"}], ",", 
+                    RowBox[{
+                    RowBox[{"SMCPrintExplanation", "[", 
+                    
+                    RowBox[{"\"Symmetric->True option in \"", ",", 
+                    "\"\[PartialD](\"", ",", 
+                    RowBox[{"SMSInternalPost", "[", "AceGen`Private`f", "]"}],
+                     ",", "\")/\[PartialD](\"", ",", 
+                    RowBox[{"SMSInternalPost", "[", "AceGen`Private`v", "]"}],
+                     ",", "\") can not be used because the matrix is not \
+numerically symmetric (unsymmetrical matrix is assumed).\"", ",", 
+                    "\"This can be the result of the simplification procedure \
+and not necessarily an error!\"", ",", "\"SMSD\"", ",", "Blue"}], "]"}], 
+                    ";"}]}], "]"}], ";"}]}], "]"}], ";"}], ",", 
+                    RowBox[{
+                    RowBox[{"If", "[", 
+                    RowBox[{
+                    RowBox[{
+                    RowBox[{
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "3", 
+                    "\[RightDoubleBracket]"}], "===", "\"Backward\""}], "||", 
+                    "AceGen`Private`q9", "||", 
+                    RowBox[{"(", 
+                    RowBox[{
+                    RowBox[{"MatchQ", "[", 
+                    RowBox[{
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "3", 
+                    "\[RightDoubleBracket]"}], ",", 
+                    RowBox[{"Automatic", "|", "\"Automatic\""}]}], "]"}], 
+                    "&&", 
+                    RowBox[{"(", 
+                    RowBox[{
+                    RowBox[{"(", 
+                    RowBox[{"AceGen`Private`q7", "&&", 
+                    RowBox[{"AceGen`Private`q5", "\[Equal]", "1"}]}], ")"}], 
+                    "||", 
+                    RowBox[{
+                    RowBox[{"0.2`", " ", "AceGen`Private`q6"}], ">", 
+                    "AceGen`Private`q5"}]}], ")"}]}], ")"}]}], ",", 
+                    RowBox[{
+                    RowBox[{"AceGen`Private`q2", "=", 
+                    RowBox[{"SMSDB", "[", 
+                    
+                    RowBox[{"AceGen`Private`q4", ",", "AceGen`Private`q8", 
+                    ",", 
+                    RowBox[{"AceGen`Private`q7", "||", "AceGen`Private`q9"}], 
+                    ",", "AceGen`Private`q1"}], "]"}]}], ";"}], ",", 
+                    RowBox[{
+                    RowBox[{"If", "[", 
+                    RowBox[{"AceGen`Private`q7", ",", 
+                    RowBox[{
+                    RowBox[{"AceGen`Private`q2", "=", 
+                    RowBox[{"Transpose", "[", 
+                    RowBox[{"SMSDGroup", "[", 
+                    
+                    RowBox[{"AceGen`Private`q4", ",", "AceGen`Private`q8", 
+                    ",", "AceGen`Private`q1"}], "]"}], "]"}]}], ";"}], ",", 
+                    RowBox[{
+                    RowBox[{"AceGen`Private`q2", "=", 
+                    RowBox[{"Transpose", "[", 
+                    RowBox[{"SMSDOne", "[", 
+                    
+                    RowBox[{"AceGen`Private`q4", ",", "AceGen`Private`q8", 
+                    ",", "AceGen`Private`q1"}], "]"}], "]"}]}], ";"}]}], 
+                    "]"}], ";"}]}], "]"}], ";", 
+                    RowBox[{"AceGen`Private`p2", "=", 
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "5", 
+                    "\[RightDoubleBracket]"}]}], ";", 
+                    RowBox[{"If", "[", 
+                    RowBox[{
+                    RowBox[{
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "5", 
+                    "\[RightDoubleBracket]"}], "&&", 
+                    RowBox[{"(", 
+                    RowBox[{
+                    RowBox[{"!", 
+                    RowBox[{"MatrixQ", "[", "AceGen`Private`v", "]"}]}], "||", 
+                    RowBox[{
+                    RowBox[{"Transpose", "[", "AceGen`Private`v", "]"}], 
+                    "=!=", "AceGen`Private`v"}]}], ")"}]}], ",", 
+                    RowBox[{
+                    RowBox[{"SMCPrintExplanation", "[", 
+                    
+                    RowBox[{"\"Symmetric->True option in \"", ",", 
+                    "\"\[PartialD](\"", ",", 
+                    RowBox[{"SMSInternalPost", "[", "AceGen`Private`f", "]"}],
+                     ",", "\")/\[PartialD](\"", ",", 
+                    RowBox[{"SMSInternalPost", "[", "AceGen`Private`v", "]"}],
+                     ",", "\") can not be used because the matrix is not \
+numerically symmetric (unsymmetrical matrix is assumed).\"", ",", 
+                    "\"This can be the result of the simplification procedure \
+and not necessarily an error!\"", ",", "\"SMSD\"", ",", "Blue"}], "]"}], ";", 
+                    RowBox[{"AceGen`Private`p2", "=", "False"}], ";"}]}], 
+                    "]"}], ";", 
+                    RowBox[{"AceGen`Private`q2", "=", 
+                    RowBox[{
+                    RowBox[{"(", 
+                    RowBox[{
+                    RowBox[{"(", 
+                    RowBox[{
+                    RowBox[{"AceGen`Private`p1", "=", 
+                    RowBox[{"SMSPattern", "[", 
+                    RowBox[{"#1", ",", 
+                    RowBox[{"SMSPattern", "[", 
+                    
+                    RowBox[{"AceGen`Private`v", ",", "Null", ",", 
+                    "\"Pattern\"", ",", 
+                    
+                    RowBox[{"AceGen`Private`q1", "\[LeftDoubleBracket]", "11",
+                     "\[RightDoubleBracket]"}], ",", 
+                    RowBox[{"0", "&"}]}], "]"}], ",", "\"Uncompress\""}], 
+                    "]"}]}], ";", 
+                    RowBox[{"If", "[", 
+                    RowBox[{"AceGen`Private`p2", ",", 
+                    RowBox[{
+                    RowBox[{"AceGen`Private`p1", "=", 
+                    RowBox[{"MapIndexed", "[", 
+                    RowBox[{
+                    RowBox[{
+                    RowBox[{
+                    RowBox[{"If", "[", 
+                    RowBox[{
+                    RowBox[{
+                    
+                    RowBox[{"#2", "\[LeftDoubleBracket]", "1", 
+                    "\[RightDoubleBracket]"}], "\[Equal]", 
+                    
+                    RowBox[{"#2", "\[LeftDoubleBracket]", "2", 
+                    "\[RightDoubleBracket]"}]}], ",", "1", ",", 
+                    FractionBox["1", "2"]}], "]"}], " ", "#1"}], "&"}], ",", 
+                    "AceGen`Private`p1", ",", 
+                    RowBox[{"{", "2", "}"}]}], "]"}]}], ";"}]}], "]"}], ";", 
+                    "AceGen`Private`p1"}], ")"}], "&"}], ")"}], "/@", 
+                    "AceGen`Private`q2"}]}], ";", 
+                    RowBox[{"AceGen`Private`p1", "=", 
+                    RowBox[{"0", " ", "AceGen`Private`v"}]}], ";", 
+                    RowBox[{"AceGen`Private`q3", "=", 
+                    RowBox[{"SMSPattern", "[", 
+                    RowBox[{"AceGen`Private`q2", ",", 
+                    RowBox[{"SMSPattern", "[", 
+                    
+                    RowBox[{"AceGen`Private`f", ",", "Null", ",", 
+                    "\"Pattern\"", ",", "NumberQ", ",", 
+                    RowBox[{"AceGen`Private`p1", "&"}]}], "]"}], ",", 
+                    "\"Uncompress\""}], "]"}]}], ";"}]}], "]"}], ";", 
+                    RowBox[{"If", "[", 
+                    RowBox[{
+                    RowBox[{"AceGen`Private`q10", "=!=", 
+                    RowBox[{"{", "}"}]}], ",", 
+                    RowBox[{
+                    
+                    RowBox[{"SMSClearDerivative", "[", "AceGen`Private`q10", 
+                    "]"}], ";"}]}], "]"}], ";", "AceGen`Private`q3"}]}], 
+                    "]"}]}]}, {" "}, {
+                    RowBox[{
+                    RowBox[{"SMSD", "[", "AceGen`Private`i__", "]"}], ":=", 
+                    RowBox[{"(", 
+                    RowBox[{
+                    RowBox[{"SMCError", "=", 
+                    RowBox[{"SMSInternalPost", "[", 
+                    RowBox[{"{", 
+                    RowBox[{"\"SMSD[\"", ",", 
+                    RowBox[{"Row", "[", 
+                    RowBox[{
+                    RowBox[{"{", "AceGen`Private`i", "}"}], ",", "\",\""}], 
+                    "]"}], ",", "\"]\""}], "}"}], "]"}]}], ";", 
+                    RowBox[{"SMCAbort", "[", 
+                    
+                    RowBox[{"\"Syntax error in differentiation.\"", ",", 
+                    "\"SMSD\"", ",", "\"SMSD\""}], "]"}], ";"}], ")"}]}]}, {
+                   " "}}, GridBoxAlignment -> {"Columns" -> {{Left}}}, 
+                  DefaultBaseStyle -> "Column", 
+                  GridBoxItemSize -> {
+                   "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}]},
+                "RowDefault"]}
+             },
+             DefaultBaseStyle->"Column",
+             GridBoxAlignment->{"Columns" -> {{Left}}},
+             
+             GridBoxItemSize->{
+              "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+            "Column"],
+           FrameMargins->{{6, 0}, {3, 6}},
+           ScrollPosition->{0., 0.}], "\<\"\"\>"},
+         {
+          PaneBox[GridBox[{
+             {
+              
+              DynamicModuleBox[{System`InformationDump`open$$ = {
+               False, False, False, False, False, False}}, 
+               StyleBox[GridBox[{
+                  {
+                   TagBox[
+                    TooltipBox[
+                    StyleBox["\<\" Documentation\"\>", "InformationRowLabel",
+                    StripOnInput->False],
+                    "\"Documentation\"",
+                    TooltipStyle->"TextStyling"],
+                    Annotation[#, "Documentation", "Tooltip"]& ], 
+                   TemplateBox[{
+                    
+                    TemplateBox[{
+                    "\"Local \[RightGuillemet]\"", "paclet:AceGen/ref/SMSD", 
+                    "paclet:AceGen/ref/SMSD", "Link", {
+                    LightDarkSwitched[
+                    RGBColor[0.9686274509803922, 0.4666666666666667, 0.]]}, 
+                    BaseStyle -> {
+                    LightDarkSwitched[
+                    RGBColor[0.0784313725490196, 0.1568627450980392, 0.6]]}}, 
+                    "HyperlinkTemplate"]},
+                    "RowDefault"]},
+                  {
+                   PaneSelectorBox[{True->
+                    ButtonBox[
+                    PaneSelectorBox[{False->
+                    TemplateBox[{"\[ThickSpace]", "\"\[ThickSpace]\"", 
+                    StyleBox[
+                    "\"Options\"", "InformationRowLabel", StripOnInput -> 
+                    False], 
+                    DynamicBox[
+                    FEPrivate`FrontEndResource[
+                    "FEBitmaps", "DownPointerOpener"]]},
+                    "RowWithSeparators"], True->
+                    TemplateBox[{"\[ThickSpace]", "\"\[ThickSpace]\"", 
+                    StyleBox[
+                    "\"Options\"", "InformationRowLabel", StripOnInput -> 
+                    False], 
+                    DynamicBox[
+                    FEPrivate`FrontEndResource[
+                    "FEBitmaps", "DownPointerOpenerHot"]]},
+                    "RowWithSeparators"]}, Dynamic[
+                    CurrentValue["MouseOver"]],
+                    FrameMargins->0,
+                    ImageSize->Automatic],
+                    Appearance->None,
+                    BaseStyle->None,
+                    
+                    ButtonFunction:>(Part[System`InformationDump`open$$, 3] = 
+                    False),
+                    Evaluator->Automatic,
+                    FrameMargins->0,
+                    ImageMargins->0,
+                    Method->"Preemptive"], False->
+                    ButtonBox[
+                    PaneSelectorBox[{False->
+                    TemplateBox[{"\[ThickSpace]", "\"\[ThickSpace]\"", 
+                    StyleBox[
+                    "\"Options\"", "InformationRowLabel", StripOnInput -> 
+                    False], 
+                    DynamicBox[
+                    FEPrivate`FrontEndResource[
+                    "FEBitmaps", "RightPointerOpener"]]},
+                    "RowWithSeparators"], True->
+                    TemplateBox[{"\[ThickSpace]", "\"\[ThickSpace]\"", 
+                    StyleBox[
+                    "\"Options\"", "InformationRowLabel", StripOnInput -> 
+                    False], 
+                    DynamicBox[
+                    FEPrivate`FrontEndResource[
+                    "FEBitmaps", "RightPointerOpenerHot"]]},
+                    "RowWithSeparators"]}, Dynamic[
+                    CurrentValue["MouseOver"]],
+                    FrameMargins->0,
+                    ImageSize->Automatic],
+                    Appearance->None,
+                    BaseStyle->None,
+                    
+                    ButtonFunction:>(Part[System`InformationDump`open$$, 3] = 
+                    True),
+                    Evaluator->Automatic,
+                    FrameMargins->0,
+                    ImageMargins->0,
+                    Method->"Preemptive"]}, Dynamic[
+                    FEPrivate`Part[System`InformationDump`open$$, 3]]], 
+                   PaneSelectorBox[{True->GridBox[{
+                    {
+                    RowBox[{"\<\"SaveLast\"\>", "\[Rule]", "True"}]},
+                    {
+                    RowBox[{"\<\"Constant\"\>", "\[Rule]", 
+                    RowBox[{"{", "}"}]}]},
+                    {
+                    RowBox[{"\<\"Mode\"\>", "\[Rule]", "Automatic"}]},
+                    {
+                    RowBox[{"\<\"Method\"\>", "\[Rule]", "Automatic"}]},
+                    {
+                    RowBox[{"\<\"SaveAll\"\>", "\[Rule]", "True"}]},
+                    {
+                    RowBox[{"\<\"IgnoreNumbers\"\>", "\[Rule]", "False"}]},
+                    {
+                    RowBox[{"\<\"Symmetric\"\>", "\[Rule]", "False"}]},
+                    {
+                    RowBox[{"\<\"IndexName\"\>", "\[Rule]", "Automatic"}]},
+                    {
+                    RowBox[{"\<\"Short\"\>", "\[Rule]", "False"}]},
+                    {
+                    RowBox[{"\<\"Implicit\"\>", "\[Rule]", "Null"}]},
+                    {
+                    RowBox[{"\<\"Dependency\"\>", "\[Rule]", 
+                    RowBox[{"{", "}"}]}]},
+                    {
+                    RowBox[{"\<\"PartialDerivatives\"\>", "\[Rule]", "True"}]},
+                    {
+                    RowBox[{"\<\"Ignore\"\>", "\[Rule]", 
+                    RowBox[{"(", 
+                    RowBox[{"False", "&"}], ")"}]}]},
+                    {
+                    StyleBox[
+                    
+                    TemplateBox[{
+                    "\"(\"", "\"\[InvisibleSpace]\"", "13", "\" total)\""},
+                    "RowDefault"], "InformationRowOpener",
+                    StripOnInput->False]}
+                    },
+                    BaselinePosition->{Baseline, {1, 1}},
+                    DefaultBaseStyle->"Column",
+                    GridBoxAlignment->{"Columns" -> {{Left}}},
+                    
+                    GridBoxItemSize->{
+                    "Columns" -> {{Automatic}}, "Rows" -> {{1.}}}], False->
+                    RowBox[{
+                    RowBox[{"\<\"SaveLast\"\>", "\[Rule]", "True"}], "\[ThinSpace]", 
+                    StyleBox["\<\"\[Ellipsis]\"\>", "InformationRowOpener",
+                    StripOnInput->False], "\[ThinSpace]", 
+                    StyleBox[
+                    
+                    TemplateBox[{
+                    "\"(\"", "\"\[InvisibleSpace]\"", "13", "\" total)\""},
+                    "RowDefault"], "InformationRowOpener",
+                    StripOnInput->False]}]}, Dynamic[
+                    FEPrivate`Part[System`InformationDump`open$$, 3]],
+                    BaselinePosition->Baseline,
+                    ImageSize->Automatic]},
+                  {
+                   TagBox[
+                    TooltipBox[
+                    StyleBox["\<\" Full Name\"\>", "InformationRowLabel",
+                    StripOnInput->False],
+                    "\"FullName\"",
+                    TooltipStyle->"TextStyling"],
+                    
+                    Annotation[#, "FullName", 
+                    "Tooltip"]& ], "\<\"AceGen`SMSD\"\>"}
+                 },
+                 AutoDelete->False,
+                 GridBoxAlignment->{"Columns" -> {Right, Left}},
+                 GridBoxDividers->None,
+                 GridBoxItemSize->{"Columns" -> {Automatic, Automatic}},
+                 GridBoxSpacings->{"Columns" -> {
+                    Offset[0.27999999999999997`], {
+                    Offset[0.5599999999999999]}, 
+                    Offset[0.27999999999999997`]}, "Rows" -> {
+                    Offset[0.2], {
+                    Offset[0.8]}, 
+                    Offset[0.2]}}], "DialogStyle",
+                StripOnInput->False],
+               DynamicModuleValues:>{}]}
+            },
+            DefaultBaseStyle->"Column",
+            GridBoxAlignment->{"Columns" -> {{Left}}},
+            GridBoxDividers->{"Columns" -> {{False}}, "Rows" -> {{False}}},
+            
+            GridBoxItemSize->{
+             "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}},
+            GridBoxSpacings->{"Columns" -> {
+                Offset[0.27999999999999997`], {
+                 Offset[0.5599999999999999]}, 
+                Offset[0.27999999999999997`]}, "Rows" -> {
+                Offset[0.2], {
+                 Offset[3.6]}, 
+                Offset[0.2]}}],
+           FrameMargins->{{6, 6}, {6, 3}}], ""},
+         {
+          ItemBox[
+           TagBox[
+            ButtonBox[
+             PaneSelectorBox[{False->
+              
+              DynamicBox[FEPrivate`FrontEndResource[
+               "FEBitmaps", "UpPointerOpener"],
+               ImageSizeCache->{10., {2.67529296875, 7.32470703125}}], True->
+              
+              DynamicBox[FEPrivate`FrontEndResource[
+               "FEBitmaps", "UpPointerOpenerHot"],
+               ImageSizeCache->{10., {2.67529296875, 7.32470703125}}]}, 
+              Dynamic[System`InformationDump`mouseOver$$]],
+             Alignment->Left,
+             Appearance->{"Default" -> None},
+             
+             ButtonFunction:>FEPrivate`Set[
+              System`InformationDump`open$$, False],
+             Evaluator->Automatic,
+             FrameMargins->{{9, 0}, {0, 0}},
+             ImageMargins->0,
+             ImageSize->Full,
+             Method->"Preemptive"],
+            EventHandlerTag[{
+             "MouseEntered" :> 
+              FEPrivate`Set[System`InformationDump`mouseOver$$, True], 
+              "MouseExited" :> 
+              FEPrivate`Set[System`InformationDump`mouseOver$$, False], 
+              Method -> "Preemptive", PassEventsDown -> Automatic, 
+              PassEventsUp -> True}]],
+           BaseStyle->"InformationTitleBackground",
+           StripOnInput->False], "\[SpanFromLeft]"}
+        },
+        AutoDelete->False,
+        FrameStyle->Directive[
+          LightDarkSwitched[
+           GrayLevel[0.8]], 
+          Thickness[Tiny]],
+        GridBoxAlignment->{"Columns" -> {Left, Right}, "Rows" -> {{Center}}},
+        GridBoxDividers->{
+         "Columns" -> {{None}}, "Rows" -> {False, {True}, False}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Grid"], False->
+      TagBox[GridBox[{
+         {
+          ItemBox[
+           PaneBox[
+            StyleBox[
+             TagBox[
+              TooltipBox[
+               StyleBox["\<\" Symbol\"\>", "InformationRowLabel",
+                StripOnInput->False],
+               "\"Symbol\"",
+               TooltipStyle->"TextStyling"],
+              Annotation[#, "Symbol", "Tooltip"]& ], "InformationTitleText",
+             StripOnInput->False],
+            FrameMargins->{{4, 0}, {-1, 1}}],
+           BaseStyle->"InformationTitleBackground",
+           StripOnInput->False], 
+          ItemBox[
+           PaneBox[
+            TooltipBox[
+             ButtonBox[
+              PaneSelectorBox[{False->
+               
+               DynamicBox[FEPrivate`FrontEndResource[
+                "FEBitmaps", "InformationHelpIcon"]], True->
+               
+               DynamicBox[FEPrivate`FrontEndResource[
+                "FEBitmaps", "InformationHelpIconHot"]]}, Dynamic[
+                CurrentValue["MouseOver"]]],
+              Appearance->None,
+              BaseStyle->"Link",
+              ButtonData->"paclet:AceGen/ref/SMSD",
+              ButtonNote->"paclet:AceGen/ref/SMSD"],
+             "\"paclet:AceGen/ref/SMSD\""],
+            FrameMargins->{{0, 4}, {0, 2}}],
+           BaseStyle->"InformationTitleBackground",
+           StripOnInput->False]},
+         {
+          ItemBox[
+           PaneBox[
+            StyleBox["\<\"AceGen`SMSD\"\>", "InformationUsageText",
+             StripOnInput->False,
+             LineSpacing->{1.5, 1.5, 3.}],
+            FrameMargins->{{10, 10}, {8, 10}}],
+           BaseStyle->"InformationUsageSubtitleBackground",
+           StripOnInput->False], 
+          ItemBox["\<\"\"\>",
+           BaseStyle->"InformationUsageSubtitleBackground",
+           StripOnInput->False]},
+         {
+          ItemBox[
+           TagBox[
+            ButtonBox[
+             PaneSelectorBox[{False->
+              
+              DynamicBox[FEPrivate`FrontEndResource[
+               "FEBitmaps", "DownPointerOpener"]], True->
+              
+              DynamicBox[FEPrivate`FrontEndResource[
+               "FEBitmaps", "DownPointerOpenerHot"]]}, Dynamic[
+              System`InformationDump`mouseOver$$]],
+             Alignment->Left,
+             Appearance->{"Default" -> None},
+             
+             ButtonFunction:>FEPrivate`Set[
+              System`InformationDump`open$$, True],
+             Evaluator->Automatic,
+             FrameMargins->{{9, 0}, {0, 0}},
+             ImageMargins->0,
+             ImageSize->Full,
+             Method->"Preemptive"],
+            
+            EventHandlerTag[{
+             "MouseEntered" :> 
+              FEPrivate`Set[System`InformationDump`mouseOver$$, True], 
+              "MouseExited" :> 
+              FEPrivate`Set[System`InformationDump`mouseOver$$, False], 
+              Method -> "Preemptive", PassEventsDown -> Automatic, 
+              PassEventsUp -> True}]],
+           BaseStyle->"InformationTitleBackground",
+           StripOnInput->False], "\[SpanFromLeft]"}
+        },
+        AutoDelete->False,
+        FrameStyle->Directive[
+          LightDarkSwitched[
+           GrayLevel[0.8]], 
+          Thickness[Tiny]],
+        GridBoxAlignment->{"Columns" -> {Left, Right}, "Rows" -> {{Center}}},
+        GridBoxDividers->{
+         "Columns" -> {{None}}, "Rows" -> {False, {True}, False}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Grid"]}, Dynamic[System`InformationDump`open$$],
+      BaselinePosition->Baseline,
+      FrameMargins->0,
+      ImageSize->Automatic],
+     DynamicModuleValues:>{}],
+    BaseStyle->"InformationGridFrame",
+    StripOnInput->False], "InformationGridPlain",
+   StripOnInput->False],
+  InformationData[<|
+   "ObjectType" -> "Symbol", "Usage" -> "AceGen`SMSD", 
+    "Documentation" -> <|"Local" -> "paclet:AceGen/ref/SMSD"|>, "OwnValues" -> 
+    None, "UpValues" -> None, "DownValues" -> 
+    Information`InformationValueForm[DownValues, AceGen`SMSD, {AceGen`SMSD[
+         Pattern[AceGen`Private`f, 
+          Blank[]], 
+         Pattern[AceGen`Private`v, 
+          Blank[]], 
+         Alternatives[
+          Pattern[AceGen`Private`j, 
+           Blank[String]], 
+          Pattern[AceGen`Private`j, 
+           Blank[Alternatives]]]] :> 
+       AceGen`SMSD[AceGen`Private`f, AceGen`Private`v, "IgnoreNumbers" -> Not[
+           FreeQ[AceGen`Private`j, "IgnoreNumbers"]], "Symmetric" -> Not[
+           FreeQ[AceGen`Private`j, "Symmetric"]]], AceGen`SMSD[
+         Pattern[AceGen`Private`f, 
+          Blank[]], {
+          Pattern[AceGen`Private`v, 
+           BlankSequence[AceGen`$V]]}, 
+         PatternTest[
+          Pattern[AceGen`Private`i, 
+           Blank[]], Head[#] =!= Rule& ], 
+         Pattern[AceGen`Private`opt, 
+          BlankNullSequence[Rule]]] :> AceGen`SMSD[AceGen`Private`f, 
+         AceGen`SMSReduce[
+          AceGen`SMSIndex[
+           AceGen`SMSGroup[{AceGen`Private`v}], AceGen`Private`i], "Name" -> 
+          AceGen`SMSCompleteName[
+            AceGen`SMSNameForm[
+             If[
+              MatchQ[
+               Map[Part[AceGen`SMSControl, 
+                 Part[AceGen`$RE, 
+                  Apply[Sequence, #]], 1, 1]& , {AceGen`Private`v}], {
+                Repeated[
+                 Subscript[
+                  StringForm["``", 
+                   HoldForm[
+                    Blank[]]], 
+                  StringForm["``", 
+                   Blank[]]]]}], 
+              ToString[
+               Part[AceGen`SMSControl, 
+                Part[AceGen`$RE, 
+                 Apply[Sequence, 
+                  Part[{AceGen`Private`v}, 1]]], 1, 1, 1, 2]], 
+              "\[DoubleStruckCapitalG]"]], 
+            ""[AceGen`Private`i][][]]], AceGen`Private`opt], AceGen`SMSD[
+         Pattern[AceGen`Private`f, 
+          Blank[]], 
+         Pattern[AceGen`Private`v, 
+          Blank[AceGen`$V]], 
+         PatternTest[
+          Pattern[AceGen`Private`i, 
+           Blank[]], Head[#] =!= Rule& ], 
+         Pattern[AceGen`Private`opt, 
+          BlankNullSequence[Rule]]] :> (If[
+          Not[
+           AceGen`SMSIsArray[AceGen`Private`v]], 
+          AceCommon`SMCError = 
+           AceGen`SMSInternalPost[{
+             "\[PartialD]", AceGen`Private`f, "/\[PartialD]", 
+              AceGen`Private`v, AceGen`Private`i, "False argument:", 
+              AceGen`Private`v}]; 
+          AceCommon`SMCAbort[
+           "Second argument must be an AceGen array object.", "SMSD", "SMSD"]; 
+          Null]; AceGen`SMSD[AceGen`Private`f, 
+          AceGen`SMSReduce[
+           AceGen`SMSIndex[AceGen`Private`v, AceGen`Private`i], "Name" -> 
+           AceGen`SMSCompleteName[
+             AceGen`SMSNameForm[AceGen`Private`v], 
+             ""[AceGen`Private`i][][]]], AceGen`Private`opt]), AceGen`SMSD[
+         Pattern[AceGen`Private`f, 
+          Blank[]], 
+         Pattern[AceGen`Private`v, 
+          Blank[]], 
+         Pattern[AceGen`Private`opt, 
+          BlankNullSequence[Rule]]] :> 
+       Module[{AceGen`Private`q1, AceGen`Private`q2, AceGen`Private`q3, 
+          AceGen`Private`q4, AceGen`Private`q5, AceGen`Private`q6, 
+          AceGen`Private`q7, AceGen`Private`q8, AceGen`Private`q9, 
+          AceGen`Private`q10, AceGen`Private`p1, AceGen`Private`p2, 
+          AceGen`Private`p3, AceGen`Private`p4, AceGen`Private`ii, 
+          AceGen`Private`jj}, 
+         AceCommon`SMCCheckOptions[{AceGen`SMSD}, "SMSD", {
+           "SaveLast" -> Alternatives[True, False], "SaveAll" -> 
+            Alternatives[True, False], "Constant" -> Blank[], "Method" -> 
+            Alternatives[Automatic, "Automatic", "Forward", "Backward"], 
+            "Mode" -> Alternatives[
+             Automatic, "Automatic", "Forward", "Backward"], "IgnoreNumbers" -> 
+            Alternatives[True, False], "Symmetric" -> 
+            Alternatives[True, False], "IndexName" -> Alternatives[Automatic, 
+              Blank[String]], "Short" -> Alternatives[True, False], 
+            "Implicit" -> Blank[], "Dependency" -> Alternatives[{}, {
+               RepeatedNull[{
+                 Blank[], 
+                 Blank[], 
+                 Blank[]}]}, {
+               Blank[], 
+               Blank[], 
+               Blank[]}], "PartialDerivatives" -> Alternatives[True, False], 
+            "Post" -> {
+              RepeatedNull[
+               Blank[Rule]]}, "Ignore" -> Alternatives[
+              Blank[Function], 
+              Blank[Symbol]]}, AceGen`Private`opt]; 
+         AceGen`Private`q1 = ReplaceAll[
+            
+            ReplaceAll[{
+             "SaveLast", "Constant", "Mode", "IgnoreNumbers", "Symmetric", 
+              "IndexName", "Short", "Dependency", "PartialDerivatives", 
+              "Implicit", "Ignore", "SaveAll", "Method"}, {
+             AceGen`Private`opt}], 
+            Options[AceGen`SMSD]]; 
+         If[Part[AceGen`Private`q1, 13] =!= Automatic, 
+           Part[AceGen`Private`q1, 3] = Part[AceGen`Private`q1, 13]]; 
+         AceGen`SMSCheckFormula[{AceGen`Private`f, AceGen`Private`v}, "SMSD"]; 
+         If[
+           Part[AceGen`Private`q1, 4], Part[AceGen`Private`q1, 11] = NumberQ]; 
+         If[Part[AceGen`Private`q1, 10] =!= Null, 
+           Part[AceGen`Private`q1, 8] = Part[AceGen`Private`q1, 10]; 
+           AceCommon`SMCPrintExplanation[
+            "The name of the option Implicit has been changed into \
+Dependency.", 
+             "Please make the change in order to be compatible with the \
+futher AceGen versions.", "SMSD", Red]; Null]; 
+         Part[AceGen`Private`q1, 2] = Union[
+            Flatten[{
+              Part[AceGen`Private`q1, 2]}]]; If[
+           Not[
+            MatchQ[
+             Part[AceGen`Private`q1, 2], {
+              RepeatedNull[
+               Blank[AceGen`$V]]}]], AceCommon`SMCError = {"\[PartialD]", 
+              AceGen`SMSInternalPost[AceGen`Private`f], "/\[PartialD]", 
+              AceGen`SMSInternalPost[AceGen`Private`v], " Constant->", 
+              AceGen`SMSInternalPost[
+               Part[AceGen`Private`q1, 2]]}; 
+           AceCommon`SMCAbort[
+            "Incorect value of the option Constant. Should be a list of \
+auxiliary variables.", "SMSD", "SMSD"]; Null]; 
+         If[Part[AceGen`Private`q1, 2] =!= {}, 
+           AceGen`Private`q10 = Map[(PrependTo[
+                Part[AceGen`SMSDeriveRule, 
+                 Part[#, 1]], {
+                 PreIncrement[
+                  Part[AceGen`SMSSession, 14]], Null, 0}]; {
+                Part[#, 1], 
+                Part[AceGen`SMSSession, 14]})& , 
+              Part[AceGen`Private`q1, 2]]; Null, AceGen`Private`q10 = {}; 
+           Null]; If[
+          Part[AceGen`Private`q1, 8] =!= {}, 
+           AceGen`Private`q10 = Join[AceGen`Private`q10, 
+              AceGen`SMSDefineDerivative[
+               Part[AceGen`Private`q1, 8]]]; Null]; 
+         AceGen`Private`q4 = 
+          AceGen`SMSPattern[AceGen`Private`f, Null, "Compress", NumberQ, 0& ]; 
+         AceGen`Private`q5 = Length[AceGen`Private`q4]; 
+         If[AceGen`Private`q5 == 0, 
+           If[AceGen`Private`q10 =!= {}, 
+             AceGen`SMSClearDerivative[AceGen`Private`q10]; Null]; 
+           AceGen`Private`p1 = 0 AceGen`Private`v; 
+           AceGen`Private`p2 = Map[If[Head[#] === List, 
+               AceGen`Private`p2[#], AceGen`Private`p1]& , #]& ; Return[
+             If[Head[AceGen`Private`f] === List, 
+              AceGen`Private`p2[AceGen`Private`f], AceGen`Private`p1], 
+             Module]]; 
+         AceGen`Private`q8 = 
+          AceGen`SMSPattern[AceGen`Private`v, Null, "Compress", 
+            Part[AceGen`Private`q1, 11]]; If[
+           Not[
+            MatchQ[AceGen`Private`q8, {
+              Repeated[
+               Blank[AceGen`$V]]}]], AceCommon`SMCError = {"\nVariable: ", 
+              AceGen`SMSInternalPost[AceGen`Private`v], 
+              " is not a true variable.", 
+              "\nThis is typically produced by  expression of the form x\
+\[DoubleRightTee]SMSReal[...]. Here the operator \[RightTee] must be used \
+instead of \[DoubleRightTee].", ""}; 
+           AceCommon`SMCAbort[
+            "Syntax error in differentiation. Independent variables have to \
+be true variables. ", "SMSD", "SMSD"]; Null]; If[
+           And[
+           Head[AceGen`Private`v] === List, Length[AceGen`Private`q8] =!= 
+            Length[
+              Flatten[AceGen`Private`v]], 
+            Part[AceGen`Private`q1, 11] === (False& ), 
+            Not[
+             Part[AceGen`Private`q1, 5]]], 
+           AceCommon`SMCPrintExplanation[
+            "Some of the independent variables appear several times in a list \
+of independet variables: ", 
+             AceGen`SMSInternalPost[AceGen`Private`v], 
+             ". The multiplicity of variables will be ignored. See \
+Symmetric->True option.", "SMSD", Blue]; Null]; 
+         AceGen`Private`q6 = Length[AceGen`Private`q8]; 
+         AceGen`Private`p1 = Part[AceGen`SMSVector, 
+            Extract[AceGen`$RE, 
+             Apply[List, AceGen`Private`q8, {1}]]]; 
+         AceGen`Private`q7 = MatchQ[AceGen`Private`p1, {
+             Repeated[
+              AceGen`SMSIndexF[
+               Blank[], 
+               Blank[], True, 
+               BlankSequence[]]]}]; 
+         AceGen`Private`q9 = MatchQ[AceGen`Private`p1, {
+             Repeated[
+              AceGen`SMSIndexF[
+               Blank[], 
+               Blank[], False, 
+               BlankSequence[]]]}]; If[
+           And[Part[AceGen`Private`q1, 3] === "Forward", AceGen`Private`q9], 
+           AceCommon`SMCPrintExplanation[
+            "Differentiation with respect to variable length arrays can only \
+be done in Backward mode", "SMSD", Blue]; Null]; If[
+           And[
+            VectorQ[AceGen`Private`f], 
+            Part[AceGen`Private`q1, 7], 
+            Not[AceGen`Private`q7], 
+            Not[AceGen`Private`q9]], AceGen`SMSM[AceGen`Private`p3, 
+             AceGen`SMSArray[AceGen`Private`q5 AceGen`Private`q6]]; 
+           AceGen`SMSDo[AceGen`Private`ii, 1, AceGen`Private`q5]; 
+           AceGen`Private`p1 = AceGen`SMSReduce[
+              AceGen`SMSPart[AceGen`Private`f, AceGen`Private`ii]]; 
+           AceGen`SMSDo[AceGen`Private`jj, 
+             If[
+              Part[AceGen`Private`q1, 5], AceGen`Private`ii, 1], 
+             AceGen`Private`q6]; If[
+             Or[Part[AceGen`Private`q1, 3] === "Forward", 
+              And[
+               MatchQ[
+                Part[AceGen`Private`q1, 3], 
+                Alternatives[Automatic, "Automatic"]], 
+               Or[
+               AceGen`Private`q6 <= 4, 0.8 AceGen`Private`q6 <= 
+                AceGen`Private`q5]]], AceGen`Private`p2 = Part[
+                AceGen`SMSDGroup[{AceGen`Private`p1}, {
+                  AceGen`SMSReduce[
+                   AceGen`SMSIndex[
+                    AceGen`SMSGroup[AceGen`Private`q8], AceGen`Private`jj]]}, 
+                 AceGen`Private`q1], 1, 1]; Null, AceGen`Private`p2 = Part[
+                AceGen`SMSDB[{AceGen`Private`p1}, {
+                  AceGen`SMSReduce[
+                   AceGen`SMSIndex[
+                    AceGen`SMSGroup[AceGen`Private`q8], AceGen`Private`jj]]}, 
+                 True, AceGen`Private`q1], 1, 1]; Null]; 
+           AceGen`SMSReplacePart[
+            AceGen`Private`p3, (AceGen`Private`ii - 1) AceGen`Private`q6 + 
+              AceGen`Private`jj -> AceGen`Private`p2]; AceGen`SMSEndDo[]; 
+           AceGen`SMSEndDo[AceGen`Private`p3]; 
+           AceGen`Private`p2 = 
+            Array[AceGen`SMSPart[
+              AceGen`Private`p3, (# - 1) AceGen`Private`q6 + #2]& , {
+              AceGen`Private`q5, AceGen`Private`q6}]; 
+           AceGen`Private`p4 = Outer[(AceGen`Private`p1 = #2; If[
+                FreeQ[
+                 Map[AceGen`SMSIsDepend[#, AceGen`Private`p1]& , #], 1], 0, 
+                1])& , 
+              Map[Cases[#, AceGen`$V[
+                  Pattern[AceGen`Private`i, 
+                   Blank[]], 
+                  Pattern[AceGen`Private`j, 
+                   Blank[]]] :> 
+                Part[AceGen`$RE, AceGen`Private`i, AceGen`Private`j], {
+                0, Infinity}, Heads -> False]& , AceGen`Private`q4], 
+              Map[Part[AceGen`$RE, 
+                Apply[Sequence, #]]& , AceGen`Private`q8], 1]; 
+           AceGen`Private`q3 = AceGen`Private`p4 AceGen`Private`p2; If[
+             Part[AceGen`Private`q1, 5], If[
+               And[
+                MatrixQ[AceGen`Private`v], Transpose[AceGen`Private`v] === 
+                AceGen`Private`v], Do[
+                 Do[
+                 Part[AceGen`Private`q3, AceGen`Private`ii, 
+                    AceGen`Private`jj] = 
+                  Part[AceGen`Private`q3, AceGen`Private`jj, 
+                    AceGen`Private`ii], {
+                  AceGen`Private`jj, 1, AceGen`Private`ii - 1}], {
+                 AceGen`Private`ii, 2, AceGen`Private`q5}]; 
+               AceGen`Private`q3 = 
+                MapIndexed[
+                 If[Part[#2, 1] == Part[#2, 2], 1, 1/2] #& , 
+                  AceGen`Private`q3, {2}]; Null, 
+               AceCommon`SMCPrintExplanation[
+                "Symmetric->True option in ", "\[PartialD](", 
+                 AceGen`SMSInternalPost[AceGen`Private`f], ")/\[PartialD](", 
+                 AceGen`SMSInternalPost[AceGen`Private`v], 
+                 ") can not be used because the matrix is not numerically \
+symmetric (unsymmetrical matrix is assumed).", 
+                 "This can be the result of the simplification procedure and \
+not necessarily an error!", "SMSD", Blue]; Null]; Null]; Null, If[
+             Or[Part[AceGen`Private`q1, 3] === "Backward", AceGen`Private`q9, 
+              And[
+               MatchQ[
+                Part[AceGen`Private`q1, 3], 
+                Alternatives[Automatic, "Automatic"]], 
+               Or[
+                And[AceGen`Private`q7, AceGen`Private`q5 == 1], 
+                0.2 AceGen`Private`q6 > AceGen`Private`q5]]], 
+             AceGen`Private`q2 = 
+              AceGen`SMSDB[AceGen`Private`q4, AceGen`Private`q8, 
+                Or[AceGen`Private`q7, AceGen`Private`q9], AceGen`Private`q1]; 
+             Null, If[AceGen`Private`q7, AceGen`Private`q2 = Transpose[
+                  AceGen`SMSDGroup[
+                  AceGen`Private`q4, AceGen`Private`q8, AceGen`Private`q1]]; 
+               Null, AceGen`Private`q2 = Transpose[
+                  AceGen`SMSDOne[
+                  AceGen`Private`q4, AceGen`Private`q8, AceGen`Private`q1]]; 
+               Null]; Null]; AceGen`Private`p2 = Part[AceGen`Private`q1, 5]; 
+           If[
+             And[
+              Part[AceGen`Private`q1, 5], 
+              Or[
+               Not[
+                MatrixQ[AceGen`Private`v]], Transpose[AceGen`Private`v] =!= 
+               AceGen`Private`v]], 
+             AceCommon`SMCPrintExplanation[
+              "Symmetric->True option in ", "\[PartialD](", 
+               AceGen`SMSInternalPost[AceGen`Private`f], ")/\[PartialD](", 
+               AceGen`SMSInternalPost[AceGen`Private`v], 
+               ") can not be used because the matrix is not numerically \
+symmetric (unsymmetrical matrix is assumed).", 
+               "This can be the result of the simplification procedure and \
+not necessarily an error!", "SMSD", Blue]; AceGen`Private`p2 = False; Null]; 
+           AceGen`Private`q2 = Map[(AceGen`Private`p1 = AceGen`SMSPattern[#, 
+                 AceGen`SMSPattern[AceGen`Private`v, Null, "Pattern", 
+                  Part[AceGen`Private`q1, 11], 0& ], "Uncompress"]; 
+              If[AceGen`Private`p2, 
+                AceGen`Private`p1 = 
+                 MapIndexed[
+                  If[Part[#2, 1] == Part[#2, 2], 1, 1/2] #& , 
+                   AceGen`Private`p1, {2}]; Null]; AceGen`Private`p1)& , 
+              AceGen`Private`q2]; AceGen`Private`p1 = 0 AceGen`Private`v; 
+           AceGen`Private`q3 = AceGen`SMSPattern[AceGen`Private`q2, 
+              AceGen`SMSPattern[
+              AceGen`Private`f, Null, "Pattern", NumberQ, 
+               AceGen`Private`p1& ], "Uncompress"]; Null]; 
+         If[AceGen`Private`q10 =!= {}, 
+           AceGen`SMSClearDerivative[AceGen`Private`q10]; Null]; 
+         AceGen`Private`q3], AceGen`SMSD[
+         Pattern[AceGen`Private`i, 
+          BlankSequence[]]] :> (
+        AceCommon`SMCError = AceGen`SMSInternalPost[{"SMSD[", 
+            Row[{AceGen`Private`i}, ","], "]"}]; 
+        AceCommon`SMCAbort[
+         "Syntax error in differentiation.", "SMSD", "SMSD"]; Null)}], 
+    "SubValues" -> None, "DefaultValues" -> None, "NValues" -> None, 
+    "FormatValues" -> None, 
+    "Options" -> {
+     "SaveLast" -> True, "Constant" -> {}, "Mode" -> Automatic, "Method" -> 
+      Automatic, "SaveAll" -> True, "IgnoreNumbers" -> False, "Symmetric" -> 
+      False, "IndexName" -> Automatic, "Short" -> False, "Implicit" -> Null, 
+      "Dependency" -> {}, "PartialDerivatives" -> True, 
+      "Ignore" -> (False& )}, "Attributes" -> {}, "FullName" -> 
+    "AceGen`SMSD"|>, False]]], "Output",
+ CellChangeTimes->{4.0072851146780663`*^9},
+ CellLabel->"Out[9]=",ExpressionUUID->"dd16131d-c9c9-9e44-b21f-235b29f9ccd9"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{
+   RowBox[{"<<", "AceGen`"}], ";"}], "\n"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"SMSInitialize", "[", 
+    RowBox[{"\"\<DifferentiateFunction\>\"", ",", 
+     RowBox[{"\"\<Language\>\"", "->", "\"\<Fortran\>\""}]}], "]"}], ";"}], 
+  "\n"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"SMSModule", "[", 
+    RowBox[{"\"\<DifferentiateFunction\>\"", ",", 
+     RowBox[{"Real", "[", 
+      RowBox[{"x$$", ",", "f$$", ",", "dfdx$$"}], "]"}]}], "]"}], ";"}], 
+  "\n"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"x", "\[RightTee]", 
+    RowBox[{"SMSReal", "[", "x$$", "]"}]}], ";"}], "\n"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"f", "\[DoubleRightTee]", 
+    RowBox[{
+     RowBox[{"x", "^", "2"}], "+", 
+     RowBox[{"Sin", "[", "x", "]"}]}]}], ";"}], "\n"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"dfdx", "\[DoubleRightTee]", 
+    RowBox[{"SMSD", "[", 
+     RowBox[{"f", ",", "x"}], "]"}]}], ";"}], "\n"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"SMSExport", "[", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{"f", ",", "dfdx"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"f$$", ",", "dfdx$$"}], "}"}]}], "]"}], ";"}], "\n"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"SMSWrite", "[", "]"}], ";"}]}], "Input",
+ CellChangeTimes->{{4.007285351532316*^9, 4.007285351532316*^9}},
+ CellLabel->"In[10]:=",ExpressionUUID->"a93931d8-04f3-2d44-87d9-381fa03dcf99"],
+
+Cell[BoxData[
+ TagBox[GridBox[{
+    {
+     TemplateBox[{
+       StyleBox["\"File: \"", Bold, 
+        RGBColor[0, 0, 1], StripOnInput -> False], 
+       "\"DifferentiateFunction.f\"", 
+       StyleBox["\"  Size: \"", Bold, 
+        RGBColor[0, 0, 1], StripOnInput -> False], "941", 
+       StyleBox["\"  Time: \"", Bold, 
+        RGBColor[0, 0, 1], StripOnInput -> False], "0"},
+      "RowDefault"]},
+    {
+     TagBox[GridBox[{
+        {
+         StyleBox["\<\"Method\"\>",
+          StripOnInput->False,
+          LineColor->RGBColor[0, 0, 1],
+          FrontFaceColor->RGBColor[0, 0, 1],
+          BackFaceColor->RGBColor[0, 0, 1],
+          GraphicsColor->RGBColor[0, 0, 1],
+          FontWeight->Bold,
+          FontColor->RGBColor[0, 0, 1]], 
+         StyleBox["\<\"DifferentiateFunction\"\>",
+          StripOnInput->False,
+          LineColor->RGBColor[0, 0, 1],
+          FrontFaceColor->RGBColor[0, 0, 1],
+          BackFaceColor->RGBColor[0, 0, 1],
+          GraphicsColor->RGBColor[0, 0, 1],
+          FontColor->RGBColor[0, 0, 1]]},
+        {
+         StyleBox["\<\"No.Formulae\"\>",
+          StripOnInput->False,
+          LineColor->RGBColor[0, 0, 1],
+          FrontFaceColor->RGBColor[0, 0, 1],
+          BackFaceColor->RGBColor[0, 0, 1],
+          GraphicsColor->RGBColor[0, 0, 1],
+          FontWeight->Bold,
+          FontColor->RGBColor[0, 0, 1]], "2"},
+        {
+         StyleBox["\<\"No.Leafs\"\>",
+          StripOnInput->False,
+          LineColor->RGBColor[0, 0, 1],
+          FrontFaceColor->RGBColor[0, 0, 1],
+          BackFaceColor->RGBColor[0, 0, 1],
+          GraphicsColor->RGBColor[0, 0, 1],
+          FontWeight->Bold,
+          FontColor->RGBColor[0, 0, 1]], "34"}
+       },
+       AutoDelete->False,
+       GridBoxAlignment->{"Columns" -> {{Left}}, "Rows" -> {{Center}}},
+       GridBoxDividers->{"Columns" -> {True, True}},
+       GridBoxFrame->{"ColumnsIndexed" -> {{{1, -1}, {1, -1}} -> True}},
+       GridBoxItemSize->{"Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+      "Grid"]}
+   },
+   DefaultBaseStyle->"Column",
+   GridBoxAlignment->{"Columns" -> {{Left}}},
+   GridBoxDividers->{"Rows" -> {True, True}},
+   GridBoxFrame->{"Columns" -> False, "Rows" -> False},
+   GridBoxItemSize->{"Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+  "Column"]], "Print",
+ CellChangeTimes->{4.0072853694665184`*^9},
+ CellLabel->
+  "During evaluation of \
+In[10]:=",ExpressionUUID->"eccff1c6-1bbe-dd40-81ac-ddd3a203d9b8"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"SMSRestore", "[", 
+  RowBox[{"dfdx", ",", "\"\<Global\>\""}], "]"}]], "Input",
+ CellChangeTimes->{{4.0072853874079514`*^9, 4.0072853874079514`*^9}},
+ CellLabel->"In[18]:=",ExpressionUUID->"88c742f6-bc88-f445-98c1-4f8eb2125552"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Part", "partw", 
+   "\"Part \\!\\(\\*RowBox[{\\\"1\\\"}]\\) of \\!\\(\\*RowBox[{\\\"{\\\", \
+\\\"}\\\"}]\\) does not exist.\"", 2, 18, 1, 29136865048119957805, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{4.0072853976167297`*^9},
+ CellLabel->
+  "During evaluation of \
+In[18]:=",ExpressionUUID->"ffc622f8-3850-354c-b142-2a0047a12eb1"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Part", "pkspec1", 
+   "\"The expression \\!\\(\\*RowBox[{RowBox[{\\\"{\\\", \
+RowBox[{RowBox[{\\\"{\\\", \\\"1\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\
+\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", \
+RowBox[{\\\"{\\\", \\\"4\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \
+\\\"5\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", \
+RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\
+\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \
+\\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\
+\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", \
+RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\
+\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \
+\\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\
+\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", \
+RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\
+\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \
+\\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\
+\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", \
+RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\
+\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \
+\\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\
+\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", \
+RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\
+\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \
+\\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\
+\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", \
+RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\
+\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \
+\\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\
+\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", \
+RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\
+\",\\\", RowBox[{\\\"\[LeftSkeleton]\\\", \\\"4950\\\", \
+\\\"\[RightSkeleton]\\\"}]}], \\\"}\\\"}], \\\"\[LeftDoubleBracket]\\\", \
+RowBox[{\\\"3\\\", \\\",\\\", \\\"1\\\"}], \\\"\[RightDoubleBracket]\\\"}]\\) \
+cannot be used as a part specification.\"", 2, 18, 2, 29136865048119957805, 
+   "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{4.0072853976488247`*^9},
+ CellLabel->
+  "During evaluation of \
+In[18]:=",ExpressionUUID->"a23c0f22-3c10-7646-be8b-99a6d2430dbb"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Part", "partw", 
+   "\"Part \\!\\(\\*RowBox[{\\\"1\\\"}]\\) of \\!\\(\\*RowBox[{\\\"{\\\", \
+\\\"}\\\"}]\\) does not exist.\"", 2, 18, 3, 29136865048119957805, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{4.0072853976622753`*^9},
+ CellLabel->
+  "During evaluation of \
+In[18]:=",ExpressionUUID->"388052bb-4c60-0a42-b7f2-538cf4fb68ca"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Part", "pkspec1", 
+   "\"The expression \\!\\(\\*RowBox[{RowBox[{\\\"{\\\", \
+RowBox[{RowBox[{\\\"{\\\", \\\"1\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\
+\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", \
+RowBox[{\\\"{\\\", \\\"4\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \
+\\\"5\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", \
+RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\
+\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \
+\\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\
+\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", \
+RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\
+\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \
+\\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\
+\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", \
+RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\
+\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \
+\\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\
+\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", \
+RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\
+\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \
+\\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\
+\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", \
+RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\
+\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \
+\\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\
+\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", \
+RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\
+\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \
+\\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\
+\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", \
+RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\
+\",\\\", RowBox[{\\\"\[LeftSkeleton]\\\", \\\"4950\\\", \
+\\\"\[RightSkeleton]\\\"}]}], \\\"}\\\"}], \\\"\[LeftDoubleBracket]\\\", \
+RowBox[{\\\"3\\\", \\\",\\\", \\\"1\\\"}], \\\"\[RightDoubleBracket]\\\"}]\\) \
+cannot be used as a part specification.\"", 2, 18, 4, 29136865048119957805, 
+   "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{4.007285397668089*^9},
+ CellLabel->
+  "During evaluation of \
+In[18]:=",ExpressionUUID->"cc8c5aee-c2be-444c-b0a6-74cd3b6e8648"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "Part", "pkspec1", 
+   "\"The expression \\!\\(\\*RowBox[{RowBox[{\\\"{\\\", \
+RowBox[{RowBox[{\\\"{\\\", \\\"1\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\
+\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", \
+RowBox[{\\\"{\\\", \\\"4\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \
+\\\"5\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", \
+RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\
+\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \
+\\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\
+\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", \
+RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\
+\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \
+\\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\
+\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", \
+RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\
+\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \
+\\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\
+\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", \
+RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\
+\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \
+\\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\
+\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", \
+RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\
+\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \
+\\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\
+\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", \
+RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\
+\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \
+\\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\
+\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", \
+RowBox[{\\\"{\\\", \\\"}\\\"}], \\\",\\\", RowBox[{\\\"{\\\", \\\"}\\\"}], \\\
+\",\\\", RowBox[{\\\"\[LeftSkeleton]\\\", \\\"4950\\\", \
+\\\"\[RightSkeleton]\\\"}]}], \\\"}\\\"}], \\\"\[LeftDoubleBracket]\\\", \
+RowBox[{\\\"3\\\", \\\",\\\", \\\"1\\\"}], \\\"\[RightDoubleBracket]\\\"}]\\) \
+cannot be used as a part specification.\"", 2, 18, 5, 29136865048119957805, 
+   "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{4.007285397672615*^9},
+ CellLabel->
+  "During evaluation of \
+In[18]:=",ExpressionUUID->"722616c2-cb82-6142-8272-f611bdab7e00"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"Part\\\", \\\"::\\\", \
+\\\"pkspec1\\\"}], \\\"MessageName\\\"]\\) will be suppressed during this \
+calculation.\"", 2, 18, 6, 29136865048119957805, "Local"},
+  "MessageTemplate",
+  BaseStyle->"MSG"]], "Message",
+ CellChangeTimes->{4.007285397680544*^9},
+ CellLabel->
+  "During evaluation of \
+In[18]:=",ExpressionUUID->"f6f7cb2a-efe3-174f-b8db-ce1320e4a9ea"],
+
+Cell[BoxData[
+ TemplateBox[<|"shortenedBoxes" -> TagBox[
+     TemplateBox[{"1"}, "OutputSizeLimit`Skeleton"], Short[#, 8]& ], "line" -> 
+   18, "sessionID" -> 29136865048119957805, "byteCount" -> 283648, "size" -> 
+   8, "stored" -> False, "expr" -> Missing["NotAvailable", "NewSessionID"], 
+   "wrap" -> OutputSizeLimit`Defer, "version" -> 1|>,
+  "OutputSizeLimitTemplate"]], "Output",
+ CellChangeTimes->{4.0072853976886787`*^9},
+ CellLabel->"Out[18]=",ExpressionUUID->"e1e54555-bca4-344c-920a-e56b4c82b180"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{
+   RowBox[{"<<", "AceGen`"}], ";"}], "\n"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"SMSInitialize", "[", 
+    RowBox[{"\"\<DifferentiateFunction\>\"", ",", 
+     RowBox[{"\"\<Language\>\"", "->", "\"\<Fortran\>\""}]}], "]"}], ";"}], 
+  "\n"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"SMSModule", "[", 
+    RowBox[{"\"\<DifferentiateFunction\>\"", ",", 
+     RowBox[{"Real", "[", 
+      RowBox[{"x$$", ",", "r$$"}], "]"}]}], "]"}], ";"}], "\n"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"x", "\[RightTee]", 
+    RowBox[{"SMSReal", "[", "x$$", "]"}]}], ";"}], "\n"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"f", "\[DoubleRightTee]", 
+    RowBox[{
+     RowBox[{"x", "^", "2"}], "+", 
+     RowBox[{"Sin", "[", "x", "]"}]}]}], ";"}], "\n"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"dfdx", "\[DoubleRightTee]", 
+    RowBox[{"SMSD", "[", 
+     RowBox[{"f", ",", "x"}], "]"}]}], ";"}], "\n"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"SMSExport", "[", 
+    RowBox[{"dfdx", ",", "r$$"}], "]"}], ";"}], "\n"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"SMSWrite", "[", "]"}], ";"}]}], "Input",
+ CellChangeTimes->{{4.0072855806036873`*^9, 4.0072855806036873`*^9}},
+ CellLabel->"In[1]:=",ExpressionUUID->"b68271cb-03b9-e643-9b42-809b27eb0bd7"],
+
+Cell[BoxData[
+ TagBox[GridBox[{
+    {
+     TemplateBox[{
+       StyleBox["\"File: \"", Bold, 
+        RGBColor[0, 0, 1], StripOnInput -> False], 
+       "\"DifferentiateFunction.f\"", 
+       StyleBox["\"  Size: \"", Bold, 
+        RGBColor[0, 0, 1], StripOnInput -> False], "896", 
+       StyleBox["\"  Time: \"", Bold, 
+        RGBColor[0, 0, 1], StripOnInput -> False], "0"},
+      "RowDefault"]},
+    {
+     TagBox[GridBox[{
+        {
+         StyleBox["\<\"Method\"\>",
+          StripOnInput->False,
+          LineColor->RGBColor[0, 0, 1],
+          FrontFaceColor->RGBColor[0, 0, 1],
+          BackFaceColor->RGBColor[0, 0, 1],
+          GraphicsColor->RGBColor[0, 0, 1],
+          FontWeight->Bold,
+          FontColor->RGBColor[0, 0, 1]], 
+         StyleBox["\<\"DifferentiateFunction\"\>",
+          StripOnInput->False,
+          LineColor->RGBColor[0, 0, 1],
+          FrontFaceColor->RGBColor[0, 0, 1],
+          BackFaceColor->RGBColor[0, 0, 1],
+          GraphicsColor->RGBColor[0, 0, 1],
+          FontColor->RGBColor[0, 0, 1]]},
+        {
+         StyleBox["\<\"No.Formulae\"\>",
+          StripOnInput->False,
+          LineColor->RGBColor[0, 0, 1],
+          FrontFaceColor->RGBColor[0, 0, 1],
+          BackFaceColor->RGBColor[0, 0, 1],
+          GraphicsColor->RGBColor[0, 0, 1],
+          FontWeight->Bold,
+          FontColor->RGBColor[0, 0, 1]], "2"},
+        {
+         StyleBox["\<\"No.Leafs\"\>",
+          StripOnInput->False,
+          LineColor->RGBColor[0, 0, 1],
+          FrontFaceColor->RGBColor[0, 0, 1],
+          BackFaceColor->RGBColor[0, 0, 1],
+          GraphicsColor->RGBColor[0, 0, 1],
+          FontWeight->Bold,
+          FontColor->RGBColor[0, 0, 1]], "20"}
+       },
+       AutoDelete->False,
+       GridBoxAlignment->{"Columns" -> {{Left}}, "Rows" -> {{Center}}},
+       GridBoxDividers->{"Columns" -> {True, True}},
+       GridBoxFrame->{"ColumnsIndexed" -> {{{1, -1}, {1, -1}} -> True}},
+       GridBoxItemSize->{"Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+      "Grid"]}
+   },
+   DefaultBaseStyle->"Column",
+   GridBoxAlignment->{"Columns" -> {{Left}}},
+   GridBoxDividers->{"Rows" -> {True, True}},
+   GridBoxFrame->{"Columns" -> False, "Rows" -> False},
+   GridBoxItemSize->{"Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+  "Column"]], "Print",
+ CellChangeTimes->{4.0072855903453865`*^9},
+ CellLabel->
+  "During evaluation of \
+In[1]:=",ExpressionUUID->"14a41587-727a-3144-ad47-3139c0289df7"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"FilePrint", "[", "\"\<DifferentiateFunction.f\>\"", "]"}]], "Input",
+ CellChangeTimes->{{4.0072856147779083`*^9, 4.0072856147779083`*^9}},
+ CellLabel->"In[9]:=",ExpressionUUID->"83689e61-00dc-7b46-a813-197348d6b71c"],
+
+Cell["\<\
+!**************************************************************
+!* AceGen    10.001 Windows (6 Aug 26)                        *
+!*           Co. J. Korelc  2020           26 Dec 26 15:53:10 *
+!**************************************************************
+! User     : Limited evaluation version
+! Notebook : AceGen_First_Example
+! Evaluation time                 : 0 s     Mode  : Optimal
+! Number of formulae              : 2       Method: Automatic
+! Subroutine                      : DifferentiateFunction size: 20
+! Total size of Mathematica  code : 20 subexpressions
+! Total size of Fortran code      : 256 bytes
+
+!******************* S U B R O U T I N E **********************
+      SUBROUTINE DifferentiateFunction(v,x,r)
+      IMPLICIT NONE
+      include 'sms.h'
+      INTEGER i01
+      DOUBLE PRECISION v(114),x,r
+      v(1)=x
+      r=2d0*v(1)+dcos(v(1))
+      END\
+\>", "Print",
+ CellChangeTimes->{4.0072856159279804`*^9},
+ CellLabel->
+  "During evaluation of \
+In[9]:=",ExpressionUUID->"17154acf-c4a1-cc44-8a86-e88ea39f39ca"]
+}, Open  ]]
+},
+WindowSize->{1440, 741.75},
+WindowMargins->{{-6, Automatic}, {Automatic, -6}},
+FrontEndVersion->"15.0 for Microsoft Windows (64-bit) (July 2, 2026)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"c9637acf-019d-b549-bb31-41ff586cf11b"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[576, 22, 1185, 33, 256, "Input",ExpressionUUID->"0be7d34a-8485-164e-a61b-e7d12e878d35"],
+Cell[1764, 57, 2437, 64, 76, "Print",ExpressionUUID->"eae73d0f-48a2-ec44-83b2-c90174120155"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4238, 126, 224, 3, 28, "Input",ExpressionUUID->"1724226e-1727-254c-9288-eddf4af38641"],
+Cell[4465, 131, 1032, 26, 323, "Print",ExpressionUUID->"1fc31707-5443-bc4b-92d9-d130c14a93f9"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[5534, 162, 195, 3, 28, "Input",ExpressionUUID->"0a949727-f13e-b145-b8a6-1bc6984fe11b"],
+Cell[5732, 167, 77609, 1657, 2059, "Output",ExpressionUUID->"dd16131d-c9c9-9e44-b21f-235b29f9ccd9"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[83378, 1829, 1497, 43, 294, "Input",ExpressionUUID->"a93931d8-04f3-2d44-87d9-381fa03dcf99"],
+Cell[84878, 1874, 2464, 65, 76, "Print",ExpressionUUID->"eccff1c6-1bbe-dd40-81ac-ddd3a203d9b8"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[87379, 1944, 251, 4, 28, "Input",ExpressionUUID->"88c742f6-bc88-f445-98c1-4f8eb2125552"],
+Cell[87633, 1950, 404, 10, 26, "Message",ExpressionUUID->"ffc622f8-3850-354c-b142-2a0047a12eb1"],
+Cell[88040, 1962, 2855, 43, 26, "Message",ExpressionUUID->"a23c0f22-3c10-7646-be8b-99a6d2430dbb"],
+Cell[90898, 2007, 404, 10, 26, "Message",ExpressionUUID->"388052bb-4c60-0a42-b7f2-538cf4fb68ca"],
+Cell[91305, 2019, 2853, 43, 26, "Message",ExpressionUUID->"cc8c5aee-c2be-444c-b0a6-74cd3b6e8648"],
+Cell[94161, 2064, 2853, 43, 26, "Message",ExpressionUUID->"722616c2-cb82-6142-8272-f611bdab7e00"],
+Cell[97017, 2109, 464, 11, 26, "Message",ExpressionUUID->"f6f7cb2a-efe3-174f-b8db-ce1320e4a9ea"],
+Cell[97484, 2122, 509, 8, 72, "Output",ExpressionUUID->"e1e54555-bca4-344c-920a-e56b4c82b180"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[98030, 2135, 1371, 38, 294, "Input",ExpressionUUID->"b68271cb-03b9-e643-9b42-809b27eb0bd7"],
+Cell[99404, 2175, 2463, 65, 76, "Print",ExpressionUUID->"14a41587-727a-3144-ad47-3139c0289df7"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[101904, 2245, 240, 3, 28, "Input",ExpressionUUID->"83689e61-00dc-7b46-a813-197348d6b71c"],
+Cell[102147, 2250, 1047, 26, 323, "Print",ExpressionUUID->"17154acf-c4a1-cc44-8a86-e88ea39f39ca"]
+}, Open  ]]
+}
+]
+*)
+
